@@ -1,6 +1,49 @@
 {
-  "lastVerified": "2026-11-26",
+  "lastVerified": "2026-11-30",
   "events": [
+    {
+      "id": "sx-nasa-ng25-liftoff-20261129",
+      "date": "2026-11-29",
+      "company": "SpaceX",
+      "program": "NG-25／Cygnus XL",
+      "category": "發射／太空站補給",
+      "status": "已發射；太陽能板已展開",
+      "tone": "positive",
+      "title": "SpaceX Falcon 9 成功發射 NG-25 太空站補給任務",
+      "summary": "NASA 確認 Cygnus XL 於台北 11/29 23:47 起飛，稍後展開兩面太陽能板，正飛往國際太空站。",
+      "detail": "Falcon 9 於 11 月 29 日 10:47 EST（15:47 UTC）自卡納維爾角 SLC-40 發射，為國際太空站運送約 11,000 磅科學設備及補給。NASA 隨後確認 Cygnus XL 的兩面太陽能板已展開。此筆不表示已完成太空站捕獲，也不計入商業星系部署。",
+      "sources": [
+        {
+          "label": "NASA 發射新聞稿",
+          "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+          "type": "官方"
+        },
+        {
+          "label": "NASA 確認太陽能板展開",
+          "url": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-deploys-solar-arrays-and-orbits-earth-toward-station/",
+          "type": "官方"
+        }
+      ]
+    },
+    {
+      "id": "sx-nasa-ng25-pad-arrival-20261128",
+      "date": "2026-11-28",
+      "company": "SpaceX",
+      "program": "NG-25／Cygnus XL",
+      "category": "發射準備／太空站補給",
+      "status": "已抵發射台",
+      "tone": "positive",
+      "title": "NASA：NG-25 的 Falcon 9 與 Cygnus XL 已抵發射台",
+      "summary": "NASA 確認 Falcon 9 與 Cygnus XL 已於 11/28 抵達 SLC-40，為 ISS 補給任務做準備。",
+      "detail": "11/28 NASA 公告確認載具和貨船已抵佛州卡納維爾角 SLC-40。當時的發射目標為 11/29 10:47 EST（台北 11/29 23:47）。此筆只記錄抵達發射台的里程碑，不是起飛確認；實際發射另列。",
+      "sources": [
+        {
+          "label": "NASA 發射台進度",
+          "url": "https://www.nasa.gov/blogs/spacestation/2026/11/28/nasa-rolls-toward-northrop-grumman-crs-25-launch-with-pad-arrival/",
+          "type": "官方"
+        }
+      ]
+    },
     {
       "id": "bo-endurosat-new-glenn-deal-20261125",
       "date": "2026-11-25",

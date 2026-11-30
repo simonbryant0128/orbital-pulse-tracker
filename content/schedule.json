@@ -1,16 +1,6 @@
 {
-  "lastVerified": "2026-11-26",
+  "lastVerified": "2026-11-30",
   "items": [
-    {
-      "id": "sx-nasa-ng25-net-20261129",
-      "company": "SpaceX",
-      "mission": "NG-25／Cygnus XL",
-      "window": "NET 台北 2026-11-29 23:47",
-      "bucket": "30d",
-      "confidence": "NASA 官方最早發射目標／非起飛確認",
-      "vehicle": "Falcon 9",
-      "source": "https://www.nasa.gov/blogs/spacestation/2026/11/24/crew-awaits-thanksgiving-day-delivery-as-another-cargo-craft-nears-launch/"
-    },
     {
       "id": "bo-endurosat-new-glenn-first-2029",
       "company": "Blue Origin",
