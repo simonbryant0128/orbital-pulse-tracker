@@ -1,14 +1,14 @@
 {
-  "lastVerified": "2026-11-26",
+  "lastVerified": "2026-11-30",
   "items": [
     {
       "id": "spacex",
       "name": "SpaceX",
       "ticker": "私人",
       "focus": "發射服務 · Starlink · Starship",
-      "status": "Falcon 9 將執行 NG-25 太空站補給；NASA 目標台北 11/29 23:47",
-      "statusTone": "watch",
-      "source": "https://www.nasa.gov/blogs/spacestation/2026/11/24/crew-awaits-thanksgiving-day-delivery-as-another-cargo-craft-nears-launch/"
+      "status": "Falcon 9 完成 NG-25 發射；Cygnus XL 已展開太陽能板，飛往國際太空站",
+      "statusTone": "positive",
+      "source": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-deploys-solar-arrays-and-orbits-earth-toward-station/"
     },
     {
       "id": "rocket-lab",
