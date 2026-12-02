@@ -1,6 +1,92 @@
 {
-  "lastVerified": "2026-11-30",
+  "lastVerified": "2026-12-02",
   "events": [
+    {
+      "id": "fly-blue-ghost-south-pole-cdr-20261201",
+      "date": "2026-12-01",
+      "company": "Firefly Aerospace",
+      "program": "Blue Ghost／月球南極",
+      "category": "任務開發／設計審查",
+      "status": "完成 CDR；最早 2029 年",
+      "tone": "positive",
+      "title": "Firefly 完成 Blue Ghost 月球南極任務關鍵設計審查",
+      "summary": "Firefly 將進入著陸器與軌道載具的製造整合階段；發射不早於 2029 年，未定日。",
+      "detail": "Firefly 於 12/1 公告已在 10 月下旬完成關鍵設計審查。任務計畫將五項 NASA CLPS 酬載運送到月球南極，並進入製造、組裝、整合及測試。2029 年是最早目標年份，尚非發射承諾。",
+      "sources": [
+        {
+          "label": "Firefly 關鍵設計審查公告",
+          "url": "https://fireflyspace.com/news/firefly-aerospace-completes-critical-design-review-for-blue-ghost-mission-to-the-moons-south-pole/",
+          "type": "官方"
+        }
+      ]
+    },
+    {
+      "id": "sx-nasa-ng25-berthed-20261201",
+      "date": "2026-12-01",
+      "company": "SpaceX",
+      "program": "NG-25／Cygnus XL",
+      "category": "抵達／太空站補給",
+      "status": "已捕獲並安裝",
+      "tone": "positive",
+      "title": "NASA 確認 NG-25 的 Cygnus XL 已安裝至國際太空站",
+      "summary": "台北 12/1 15:54 由機械臂捕獲，18:37 安裝至 Unity 艙；不計入商業衛星部署。",
+      "detail": "NASA 確認 Northrop Grumman 的 Cygnus XL 在 12/1 02:54 EST 由 Canadarm2 捕獲，05:37 EST 安裝至 Unity 艙朝地球的一側；兩者對應台北 15:54 和 18:37。這是補給任務的到站里程碑，不是新火箭發射或衛星部署。",
+      "sources": [
+        {
+          "label": "NASA 捕獲確認",
+          "url": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-captured-with-robotic-arm/",
+          "type": "官方"
+        },
+        {
+          "label": "NASA 安裝確認",
+          "url": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-installed-on-station-for-cargo-operations/",
+          "type": "官方"
+        }
+      ]
+    },
+    {
+      "id": "sx-oneweb5-faa-window-20261206",
+      "date": "2026-12-01",
+      "company": "SpaceX",
+      "program": "Falcon 9／OneWeb 5",
+      "category": "發射規劃／空域窗口",
+      "status": "FAA 規劃台北 12/6 23:44 起",
+      "tone": "watch",
+      "title": "FAA 列出 SpaceX OneWeb 5 的 12/6 空域窗口",
+      "summary": "主空域作業窗口為台北 12/6 23:44 至 12/7 00:48；並非業者確認的起飛時間。",
+      "detail": "FAA 作業公告將 OneWeb 5 列為 Vandenberg 的規劃任務，主空域窗口是 12/6 15:44–16:48 UTC，備用窗口是 12/7 15:40–16:43 UTC。本次不據此推定衛星批次、數量或部署結果。",
+      "sources": [
+        {
+          "label": "FAA 11/30 作業公告",
+          "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11302026&advn=71",
+          "type": "官方"
+        }
+      ]
+    },
+    {
+      "id": "sx-mda-chorus-window-20261204",
+      "date": "2026-12-01",
+      "company": "SpaceX",
+      "program": "Falcon 9／MDA CHORUS",
+      "category": "發射規劃／空域窗口",
+      "status": "台北 12/4 20:45–22:17（FAA）",
+      "tone": "watch",
+      "title": "MDA CHORUS：SpaceX 目標 12/4 發射，FAA 列主窗口",
+      "summary": "Falcon 9 任務目標為 12/4；FAA 主空域作業窗口為台北 20:45–22:17，不等於起飛時間。",
+      "detail": "SpaceX 任務頁把 12 月 4 日列為目標。FAA 作業公告列出主窗口 12/4 12:45–14:17 UTC（台北 20:45–22:17），備用窗口為 12/5 同時段。這是空域作業窗口，未確認起飛或部署。",
+      "sources": [
+        {
+          "label": "FAA 11/30 作業公告",
+          "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11302026&advn=71",
+          "type": "官方"
+        },
+        {
+          "label": "SpaceX MDA CHORUS 任務頁",
+          "url": "https://www.spacex.com/launches/mdachorus?trk=public_post_reshare-text",
+          "type": "官方"
+        }
+      ]
+    },
     {
       "id": "sx-nasa-ng25-liftoff-20261129",
       "date": "2026-11-29",
