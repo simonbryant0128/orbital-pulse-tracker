@@ -1,6 +1,36 @@
 {
-  "lastVerified": "2026-11-30",
+  "lastVerified": "2026-12-02",
   "items": [
+    {
+      "id": "sx-mda-chorus-window-20261204",
+      "company": "SpaceX",
+      "mission": "MDA CHORUS",
+      "window": "台北 12/4 20:45–22:17（FAA 空域）",
+      "bucket": "30d",
+      "confidence": "SpaceX 目標 12/4；時間只代表 FAA 空域窗口",
+      "vehicle": "Falcon 9",
+      "source": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11302026&advn=71"
+    },
+    {
+      "id": "sx-oneweb5-faa-window-20261206",
+      "company": "SpaceX",
+      "mission": "OneWeb 5",
+      "window": "台北 12/6 23:44 至 12/7 00:48（FAA 空域）",
+      "bucket": "30d",
+      "confidence": "FAA 空域規劃／不等於業者確認的起飛時間",
+      "vehicle": "Falcon 9",
+      "source": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11302026&advn=71"
+    },
+    {
+      "id": "fly-blue-ghost-south-pole-cdr-20261201",
+      "company": "Firefly Aerospace",
+      "mission": "Blue Ghost 月球南極任務",
+      "window": "不早於 2029 年（未定日）",
+      "bucket": "90plus",
+      "confidence": "Firefly 公告目標年份／無確切日期",
+      "vehicle": "發射載具未在本次公告指定",
+      "source": "https://fireflyspace.com/news/firefly-aerospace-completes-critical-design-review-for-blue-ghost-mission-to-the-moons-south-pole/"
+    },
     {
       "id": "bo-endurosat-new-glenn-first-2029",
       "company": "Blue Origin",

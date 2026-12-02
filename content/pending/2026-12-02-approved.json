@@ -1,0 +1,30 @@
+{
+  "state": "approved-source-snapshot",
+  "checkedDate": "2026-12-02",
+  "events": [
+    {
+      "id": "sx-mda-chorus-window-20261204",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-01"
+    },
+    {
+      "id": "sx-oneweb5-faa-window-20261206",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-01"
+    },
+    {
+      "id": "sx-nasa-ng25-berthed-20261201",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-02"
+    },
+    {
+      "id": "fly-blue-ghost-south-pole-cdr-20261201",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-02"
+    }
+  ]
+}
