@@ -1,6 +1,25 @@
 {
-  "lastVerified": "2026-12-02",
+  "lastVerified": "2026-12-03",
   "events": [
+    {
+      "id": "amzn-leo-puget-sound-expansion-20261202",
+      "date": "2026-12-02",
+      "company": "Amazon Leo",
+      "program": "Amazon Leo",
+      "category": "衛星製造／產能擴建",
+      "status": "已公告；工廠規劃 2028 年支援生產",
+      "tone": "positive",
+      "title": "Amazon Leo 宣布近 20 億美元擴建衛星產能及研發設施",
+      "summary": "Amazon 將在西雅圖港設衛星工廠，並在 Bellevue 設研發及營運總部；新廠預計使衛星製造產能增至三倍以上。",
+      "detail": "Amazon 於 12 月 2 日宣布在華盛頓州擴建兩處設施，合計約 140 萬平方英尺，預計支援超過 1,400 個職位。西雅圖港新廠預計於 2028 年可支援生產；Bellevue 園區將成為長期研發與營運總部。此次公告未新增已部署數，也未公布下一次發射日期。",
+      "sources": [
+        {
+          "label": "Amazon Leo 擴建公告",
+          "url": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-satellite-factory-seattle-bellevue",
+          "type": "官方"
+        }
+      ]
+    },
     {
       "id": "fly-blue-ghost-south-pole-cdr-20261201",
       "date": "2026-12-01",
