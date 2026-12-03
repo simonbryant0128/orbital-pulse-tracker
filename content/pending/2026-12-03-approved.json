@@ -1,0 +1,12 @@
+{
+  "state": "approved-source-snapshot",
+  "checkedDate": "2026-12-03",
+  "events": [
+    {
+      "id": "amzn-leo-puget-sound-expansion-20261202",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-03"
+    }
+  ]
+}
