@@ -1,0 +1,12 @@
+{
+  "state": "approved-source-snapshot",
+  "checkedDate": "2026-12-04",
+  "events": [
+    {
+      "id": "amzn-bo-new-glenn-120-launches-20261203",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-04"
+    }
+  ]
+}

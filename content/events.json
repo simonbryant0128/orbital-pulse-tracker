@@ -1,6 +1,30 @@
 {
-  "lastVerified": "2026-12-03",
+  "lastVerified": "2026-12-04",
   "events": [
+    {
+      "id": "amzn-bo-new-glenn-120-launches-20261203",
+      "date": "2026-12-03",
+      "company": "Amazon Leo",
+      "program": "Amazon Leo Gen 2／D2D × New Glenn",
+      "category": "合約／多次發射",
+      "status": "新增 120 次；規劃自 2029 年起",
+      "tone": "positive",
+      "title": "Amazon Leo 向 Blue Origin 新增 120 次 New Glenn 發射訂單",
+      "summary": "新約包含 50 次 New Glenn 7×2、70 次 9×4，規劃自 2029 年起執行，支援 Gen 2 與直連手機衛星。",
+      "detail": "Amazon 與 Blue Origin 均在 12 月 3 日公布這筆合約。這 120 次是原有 24 次 New Glenn 訂單之外的新訂單。Amazon 表示，新約提供可運送超過 5,000 顆下一代衛星的發射運力；這不是已部署數，也不代表單次任務的衛星數。首班僅公布 2029 年，未定月份或日期；Amazon Leo 整體星座的下一班發射並未因此確定。",
+      "sources": [
+        {
+          "label": "Amazon Leo 發射合約公告",
+          "url": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal",
+          "type": "官方"
+        },
+        {
+          "label": "Blue Origin 新增 New Glenn 訂單公告",
+          "url": "https://www.blueorigin.com/news/amazon-leo-secures-120-incremental-new-glenn-launches",
+          "type": "官方"
+        }
+      ]
+    },
     {
       "id": "amzn-leo-puget-sound-expansion-20261202",
       "date": "2026-12-02",
