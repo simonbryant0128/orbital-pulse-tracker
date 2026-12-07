@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import test from "node:test";
+import { assertLegacyConstellationsPreserved } from "./helpers/verified-baseline.mjs";
 
 const readJson = async (name) => JSON.parse(await readFile(new URL(`../content/${name}`, import.meta.url), "utf8"));
 
@@ -38,7 +39,7 @@ test("October 4 preserves deployment totals and records the Falcon Heavy recover
   assert.ok(event.sources.every((source) => new URL(source.url).hostname === "www.spacex.com"));
   assert.ok(schedule.items.length >= 13);
   assert.ok(schedule.lastVerified >= "2026-10-04");
-  assert.equal(constellations.items.length, 7);
+  assertLegacyConstellationsPreserved(constellations.items);
   assert.ok(constellations.lastVerified >= "2026-10-04");
   assert.ok(constellations.items.every((item) => item.lastChecked >= "2026-10-04"));
   assert.ok(companies.items.find((item) => item.id === "spacex").status);

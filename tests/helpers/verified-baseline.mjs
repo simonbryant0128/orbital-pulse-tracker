@@ -1,4 +1,15 @@
 import { readFile } from "node:fs/promises";
+import assert from "node:assert/strict";
+
+// Live deployments may add a verified program, but must never drop or
+// duplicate one of the seven programs covered by the historical checks.
+export function assertLegacyConstellationsPreserved(items) {
+  const baseline = [
+    "starlink", "amazon-leo", "ast-spacemobile", "planet-pelican",
+    "blacksky-gen3", "spire-2026", "globalstar-hibleo4",
+  ];
+  for (const id of baseline) assert.equal(items.filter((item) => item.id === id).length, 1, id);
+}
 
 // Historical batches must not freeze the live dashboard at an expired window.
 // These mutable views use the last verified pre-recovery snapshot; the recovery
