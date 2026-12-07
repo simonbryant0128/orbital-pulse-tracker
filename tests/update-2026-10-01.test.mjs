@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import test from "node:test";
+import { assertLegacyConstellationsPreserved } from "./helpers/verified-baseline.mjs";
 
 const readJson = async (name) => JSON.parse(await readFile(new URL(`../content/${name}`, import.meta.url), "utf8"));
 
@@ -42,7 +43,7 @@ test("October 1 keeps deployment totals fixed and uses official mission windows"
   assert.ok(!schedule.items.some((item) => item.id === "sx-transporter18-faa-window-20260924"));
   const lunar = schedule.items.find((item) => item.id === "fly-starcloud-lunar-ai-compute-20260930");
   assert.equal(lunar.window, "NET 2028（未定日）");
-  assert.equal(constellations.items.length, 7);
+  assertLegacyConstellationsPreserved(constellations.items);
   assert.ok(constellations.lastVerified >= "2026-10-02");
   assert.ok(companies.items.find((item) => item.id === "firefly-aerospace").status);
 });

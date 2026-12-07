@@ -59,8 +59,8 @@
       "vehicle": "New Glenn 7×2 / 9×4",
       "status": "異常調查與復飛準備",
       "statusTone": "watch",
-      "headline": "GS1-3 改良 BE-4 主氧閥通過資格測試",
-      "detail": "Blue Origin 已完成改良主氧閥資格測試，並把設計導入即將執行任務的 BE-4 引擎；GS1-3 熱試異常調查預計 2026 年 11 月稍晚完成。GS3 2028 繞月任務仍保留。",
+      "headline": "第二級完成 Stennis 驗收熱試",
+      "detail": "Blue Origin 確認第二級完成在 NASA Stennis 的首次驗收熱試，屬復飛準備；本次公告沒有給出復飛日期，也未宣布異常調查結束。",
       "stages": [
         {
           "label": "LC-36A 建置",
@@ -72,6 +72,10 @@
         },
         {
           "label": "GS3 液氫箱壓測",
+          "state": "complete"
+        },
+        {
+          "label": "第二級 Stennis 驗收熱試",
           "state": "complete"
         },
         {
@@ -87,8 +91,8 @@
           "state": "upcoming"
         }
       ],
-      "next": "2026-11 稍晚｜GS1-3 異常調查預計完成（未定日）",
-      "source": "https://www.blueorigin.com/news/gs1-3-hotfire-updates"
+      "next": "復飛日期待官方公告",
+      "source": "https://www.blueorigin.com/news/new-glenn-second-stage-completes-first-hotfire-at-stennis"
     }
   ]
 }

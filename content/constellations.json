@@ -1,6 +1,6 @@
 {
-  "lastVerified": "2026-11-25",
-  "methodology": "Amazon Leo、AST SpaceMobile、Planet、BlackSky、Spire 與 Globalstar 採公司官方任務、投資人關係或監管申報資料；Starlink 採 Jonathan McDowell 的第三方 Total Working 軌道統計。下一次任務只採官方窗口，未公布確切日期時不以第三方預測補值。不同計畫的總量、來源日與統計口徑不同，不應直接互相比較。",
+  "lastVerified": "2026-12-05",
+  "methodology": "Amazon Leo、AST SpaceMobile、Planet、BlackSky、Spire、Globalstar 與 MDA CHORUS 採公司官方任務、投資人關係或監管申報資料；Starlink 採 Jonathan McDowell 的第三方 Total Working 軌道統計。下一次任務只採官方窗口，未公布確切日期時不以第三方預測補值。不同計畫的總量、來源日與統計口徑不同，不應直接互相比較。",
   "items": [
     {
       "id": "starlink",
@@ -327,6 +327,43 @@
         {
           "label": "第二批待發射",
           "value": 9
+        }
+      ]
+    },
+    {
+      "id": "mda-chorus",
+      "name": "MDA CHORUS",
+      "company": "MDA Space",
+      "current": 3,
+      "displayValue": "3",
+      "metric": "已入軌星座組成，含既有 RADARSAT-2；非均已商轉",
+      "currentAsOf": "2026-12-04",
+      "baseline": 1,
+      "baselineAsOf": "2026-12-04",
+      "accent": "cyan",
+      "source": "https://mda.space/article/mda-space-successfully-launches-satellites-for-mda-chorus-constellation",
+      "sourceClass": "營運方官方公告",
+      "lastChecked": "2026-12-05",
+      "deployment": {
+        "totalLabel": "已入軌星座組成",
+        "nextMission": "下一次衛星發射未公布",
+        "nextLaunchDate": null,
+        "nextLaunchDisplay": "待官方公告",
+        "nextStatus": "兩顆新衛星已開始調試。2027 年為商業營運預期，不是發射窗口。",
+        "nextVehicle": "待官方公告",
+        "nextSourceLabel": "MDA Space 發射與首次通訊公告",
+        "nextSource": "https://mda.space/article/mda-space-successfully-launches-satellites-for-mda-chorus-constellation",
+        "scheduleConfidence": "未公布後續發射窗口"
+      },
+      "breakdownLabel": "12/4 發射後的三顆星座組成",
+      "breakdown": [
+        {
+          "label": "本次發射、調試中的新衛星",
+          "value": 2
+        },
+        {
+          "label": "原已在軌的 RADARSAT-2",
+          "value": 1
         }
       ]
     }

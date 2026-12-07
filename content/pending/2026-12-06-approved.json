@@ -1,0 +1,32 @@
+{
+  "state": "approved-source-snapshot",
+  "checkedDate": "2026-12-06",
+  "events": [
+    {
+      "id": "sx-oneweb5-faa-window-revision-20261206",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-06"
+    },
+    {
+      "id": "sx-mda-chorus-deployed-20261204",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-05"
+    },
+    {
+      "id": "bo-new-glenn-gs2-stennis-acceptance-20261204",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-05"
+    }
+  ],
+  "deployments": [
+    {
+      "id": "mda-chorus",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-05"
+    }
+  ]
+}

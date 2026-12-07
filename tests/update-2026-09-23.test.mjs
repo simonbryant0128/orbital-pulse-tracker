@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import test from "node:test";
+import { assertLegacyConstellationsPreserved } from "./helpers/verified-baseline.mjs";
 
 const readJson = async (name) => JSON.parse(await readFile(new URL(`../content/${name}`, import.meta.url), "utf8"));
 const batch = await readJson("pending/2026-09-23-approved.json");
@@ -49,7 +50,7 @@ test("September 23 Starship schedule closes without changing deployment totals",
   const item = schedule.items.find((candidate) => candidate.id === "sx-starship-flight14-spacex-window-review-20260916");
   assert.equal(item, undefined);
   const constellations = await readJson("constellations.json");
-  assert.equal(constellations.items.length, 7);
+  assertLegacyConstellationsPreserved(constellations.items);
   assert.ok(publishedCount(await readJson("events.json")) >= 82);
 });
 
