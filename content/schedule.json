@@ -1,25 +1,15 @@
 {
-  "lastVerified": "2026-12-02",
+  "lastVerified": "2026-12-06",
   "items": [
     {
-      "id": "sx-mda-chorus-window-20261204",
-      "company": "SpaceX",
-      "mission": "MDA CHORUS",
-      "window": "台北 12/4 20:45–22:17（FAA 空域）",
-      "bucket": "30d",
-      "confidence": "SpaceX 目標 12/4；時間只代表 FAA 空域窗口",
-      "vehicle": "Falcon 9",
-      "source": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11302026&advn=71"
-    },
-    {
-      "id": "sx-oneweb5-faa-window-20261206",
+      "id": "sx-oneweb5-faa-window-revision-20261206",
       "company": "SpaceX",
       "mission": "OneWeb 5",
-      "window": "台北 12/6 23:44 至 12/7 00:48（FAA 空域）",
+      "window": "台北 12/7 23:40 至 12/8 00:43（FAA 空域）",
       "bucket": "30d",
-      "confidence": "FAA 空域規劃／不等於業者確認的起飛時間",
+      "confidence": "FAA 12/6 第 003 號作業公告／不等於業者確認的起飛時間",
       "vehicle": "Falcon 9",
-      "source": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11302026&advn=71"
+      "source": "https://www.fly.faa.gov/adv/adv_spt"
     },
     {
       "id": "fly-blue-ghost-south-pole-cdr-20261201",

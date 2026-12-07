@@ -1,14 +1,14 @@
 {
-  "lastVerified": "2026-12-04",
+  "lastVerified": "2026-12-06",
   "items": [
     {
       "id": "spacex",
       "name": "SpaceX",
       "ticker": "私人",
       "focus": "發射服務 · Starlink · Starship",
-      "status": "NG-25 已安裝至國際太空站；FAA 已列 MDA CHORUS、OneWeb 5 空域窗口",
+      "status": "MDA CHORUS 兩顆新衛星已入軌並開始調試",
       "statusTone": "positive",
-      "source": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-installed-on-station-for-cargo-operations/"
+      "source": "https://mda.space/article/mda-space-successfully-launches-satellites-for-mda-chorus-constellation"
     },
     {
       "id": "rocket-lab",
@@ -24,9 +24,9 @@
       "name": "Blue Origin",
       "ticker": "私人",
       "focus": "New Glenn · 月球系統 · Quartz 地面網路",
-      "status": "Amazon Leo 新增 120 次 New Glenn 訂單；規劃自 2029 年起",
+      "status": "New Glenn 第二級完成在 Stennis 的驗收熱試；復飛日未定",
       "statusTone": "positive",
-      "source": "https://www.blueorigin.com/news/amazon-leo-secures-120-incremental-new-glenn-launches"
+      "source": "https://www.blueorigin.com/news/new-glenn-second-stage-completes-first-hotfire-at-stennis"
     },
     {
       "id": "amazon-leo",

@@ -1,6 +1,68 @@
 {
-  "lastVerified": "2026-12-04",
+  "lastVerified": "2026-12-06",
   "events": [
+    {
+      "id": "sx-oneweb5-faa-window-revision-20261206",
+      "date": "2026-12-06",
+      "company": "SpaceX",
+      "program": "Falcon 9／OneWeb 5",
+      "category": "發射規劃／空域窗口",
+      "status": "台北 12/7 23:40 起（FAA）",
+      "tone": "watch",
+      "title": "FAA 更新 OneWeb 5 主空域窗口至台北 12/7 深夜",
+      "summary": "主窗口改為台北 12/7 23:40 至 12/8 00:43，備用窗口為 12/9 23:31 至 12/10 00:34；未確認起飛。",
+      "detail": "FAA 12/6 00:23 UTC（台北 08:23）的第 003 號作業公告將原備用日期 12/7 UTC 改列為主窗口（15:40–16:43 UTC），並列 12/9 15:31–16:34 UTC 為備用。這是空域作業規劃，不等於業者確認的起飛時間；未推定載荷數或部署結果。",
+      "sources": [
+        {
+          "label": "FAA 作業公告（12/6 第 003 號）",
+          "url": "https://www.fly.faa.gov/adv/adv_spt",
+          "type": "官方"
+        }
+      ]
+    },
+    {
+      "id": "sx-mda-chorus-deployed-20261204",
+      "date": "2026-12-04",
+      "company": "SpaceX",
+      "program": "Falcon 9／MDA CHORUS",
+      "category": "發射／衛星部署",
+      "status": "2 顆已入軌；調試中",
+      "tone": "positive",
+      "title": "SpaceX 發射 MDA CHORUS，兩顆新衛星確認分離與通訊",
+      "summary": "MDA Space 確認 Falcon 9 於台北 12/4 20:55 起飛。兩顆新衛星已分離、取得首次通訊，進入調試。",
+      "detail": "MDA Space 在美東 12/4 12:50 公告確認新衛星已入軌。此次新增兩顆，連同既有 RADARSAT-2，MDA CHORUS 星座共三顆。此數字不代表三顆都已投入商轉；商業營運預計 2027 年開始，未公布日期。其他共乘載荷不列入 CHORUS。",
+      "sources": [
+        {
+          "label": "MDA Space 發射與首次通訊公告",
+          "url": "https://mda.space/article/mda-space-successfully-launches-satellites-for-mda-chorus-constellation",
+          "type": "官方"
+        },
+        {
+          "label": "MDA Space 發稿時間",
+          "url": "https://www.prnewswire.com/news-releases/mda-space-successfully-launches-satellites-for-mda-chorus-constellation-302958158.html",
+          "type": "官方"
+        }
+      ]
+    },
+    {
+      "id": "bo-new-glenn-gs2-stennis-acceptance-20261204",
+      "date": "2026-12-04",
+      "company": "Blue Origin",
+      "program": "New Glenn／第二級",
+      "category": "測試／復飛準備",
+      "status": "完成驗收熱試；復飛日未定",
+      "tone": "positive",
+      "title": "New Glenn 第二級在 Stennis 完成驗收熱試",
+      "summary": "Blue Origin 確認第二級完成在 NASA Stennis 的首次驗收熱試；這是復飛準備，不是飛行或復飛日期公告。",
+      "detail": "Blue Origin 於 12/4 公布，New Glenn 第二級完成在 NASA Stennis 太空中心的驗收熱試，下一件第二級測試載具也已到場。公告沒有宣布復飛日期，也沒有宣告先前的異常調查結束。",
+      "sources": [
+        {
+          "label": "Blue Origin 第二級驗收公告",
+          "url": "https://www.blueorigin.com/news/new-glenn-second-stage-completes-first-hotfire-at-stennis",
+          "type": "官方"
+        }
+      ]
+    },
     {
       "id": "amzn-bo-new-glenn-120-launches-20261203",
       "date": "2026-12-03",
