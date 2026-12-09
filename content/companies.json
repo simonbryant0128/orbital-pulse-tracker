@@ -1,14 +1,14 @@
 {
-  "lastVerified": "2026-12-06",
+  "lastVerified": "2026-12-09",
   "items": [
     {
       "id": "spacex",
       "name": "SpaceX",
-      "ticker": "私人",
+      "ticker": "SPCX",
       "focus": "發射服務 · Starlink · Starship",
-      "status": "MDA CHORUS 兩顆新衛星已入軌並開始調試",
+      "status": "OneWeb 首批 32 顆更新衛星已入軌",
       "statusTone": "positive",
-      "source": "https://mda.space/article/mda-space-successfully-launches-satellites-for-mda-chorus-constellation"
+      "source": "https://www.airbus.com/en/newsroom/stories/2026-12-oneweb-launch-32-airbus-built-satellites-strengthen-european-space-autonomy"
     },
     {
       "id": "rocket-lab",
@@ -24,9 +24,9 @@
       "name": "Blue Origin",
       "ticker": "私人",
       "focus": "New Glenn · 月球系統 · Quartz 地面網路",
-      "status": "New Glenn 第二級完成在 Stennis 的驗收熱試；復飛日未定",
+      "status": "首輪外部募資逾 100 億美元；New Glenn 復飛日未定",
       "statusTone": "positive",
-      "source": "https://www.blueorigin.com/news/new-glenn-second-stage-completes-first-hotfire-at-stennis"
+      "source": "https://www.blueorigin.com/news/blue-origin-raises-more-than-10-billion-in-series-a"
     },
     {
       "id": "amazon-leo",

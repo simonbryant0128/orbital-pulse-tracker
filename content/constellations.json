@@ -1,6 +1,6 @@
 {
-  "lastVerified": "2026-12-05",
-  "methodology": "Amazon Leo、AST SpaceMobile、Planet、BlackSky、Spire、Globalstar 與 MDA CHORUS 採公司官方任務、投資人關係或監管申報資料；Starlink 採 Jonathan McDowell 的第三方 Total Working 軌道統計。下一次任務只採官方窗口，未公布確切日期時不以第三方預測補值。不同計畫的總量、來源日與統計口徑不同，不應直接互相比較。",
+  "lastVerified": "2026-12-09",
+  "methodology": "Amazon Leo、AST SpaceMobile、Planet、BlackSky、Spire、Globalstar、MDA CHORUS 與 OneWeb 更新計畫採公司官方任務、投資人關係或監管申報資料；Starlink 採 Jonathan McDowell 的第三方 Total Working 軌道統計。下一次任務只採官方窗口，未公布確切日期時不以第三方預測補值。不同計畫的總量、來源日與統計口徑不同，不應直接互相比較。",
   "items": [
     {
       "id": "starlink",
@@ -364,6 +364,40 @@
         {
           "label": "原已在軌的 RADARSAT-2",
           "value": 1
+        }
+      ]
+    },
+    {
+      "id": "oneweb-renewal",
+      "name": "OneWeb 星座更新計畫",
+      "company": "Eutelsat",
+      "current": 32,
+      "displayValue": "32 / 669",
+      "metric": "669 顆更新計畫已入軌 32；非整座 OneWeb 在軌數或在役數",
+      "currentAsOf": "2026-12-08",
+      "baseline": 0,
+      "baselineAsOf": "2026-12-06",
+      "goal": 669,
+      "accent": "violet",
+      "source": "https://www.airbus.com/en/newsroom/stories/2026-12-oneweb-launch-32-airbus-built-satellites-strengthen-european-space-autonomy",
+      "sourceClass": "Airbus 入軌確認／Eutelsat 任務公告",
+      "lastChecked": "2026-12-09",
+      "deployment": {
+        "totalLabel": "更新計畫累計已入軌",
+        "nextMission": "下一批 OneWeb 更新衛星（任務未公布）",
+        "nextLaunchDate": null,
+        "nextLaunchDisplay": "待官方公告",
+        "nextStatus": "首批 32 顆已入軌；下一班時間窗與載具未公布。整座星座官方概述逾 600 顆，不與本批相加。",
+        "nextVehicle": "待官方公告",
+        "nextSourceLabel": "Eutelsat OneWeb 任務公告",
+        "nextSource": "https://www.eutelsat.com/mediacentre/blog/oneweb-launch-21",
+        "scheduleConfidence": "未公布下一次發射日期或窗口"
+      },
+      "breakdownLabel": "669 顆更新計畫（非全星座）",
+      "breakdown": [
+        {
+          "label": "首批已入軌",
+          "value": 32
         }
       ]
     }

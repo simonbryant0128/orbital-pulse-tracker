@@ -1,16 +1,6 @@
 {
-  "lastVerified": "2026-12-06",
+  "lastVerified": "2026-12-09",
   "items": [
-    {
-      "id": "sx-oneweb5-faa-window-revision-20261206",
-      "company": "SpaceX",
-      "mission": "OneWeb 5",
-      "window": "台北 12/7 23:40 至 12/8 00:43（FAA 空域）",
-      "bucket": "30d",
-      "confidence": "FAA 12/6 第 003 號作業公告／不等於業者確認的起飛時間",
-      "vehicle": "Falcon 9",
-      "source": "https://www.fly.faa.gov/adv/adv_spt"
-    },
     {
       "id": "fly-blue-ghost-south-pole-cdr-20261201",
       "company": "Firefly Aerospace",

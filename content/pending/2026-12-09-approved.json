@@ -1,0 +1,32 @@
+{
+  "state": "approved-source-snapshot",
+  "checkedDate": "2026-12-09",
+  "events": [
+    {
+      "id": "sx-oneweb21-deployed-20261207",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-09"
+    },
+    {
+      "id": "bo-series-a-new-glenn-terawave-20261207",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-09"
+    },
+    {
+      "id": "sx-tsla-combination-review-ended-20261207",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-09"
+    }
+  ],
+  "deployments": [
+    {
+      "id": "oneweb-renewal",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-09"
+    }
+  ]
+}
