@@ -1,6 +1,73 @@
 {
-  "lastVerified": "2026-12-06",
+  "lastVerified": "2026-12-09",
   "events": [
+    {
+      "id": "sx-oneweb21-deployed-20261207",
+      "date": "2026-12-07",
+      "company": "SpaceX",
+      "program": "Falcon 9／OneWeb Launch #21",
+      "category": "發射／衛星部署",
+      "status": "32 顆已入軌",
+      "tone": "positive",
+      "title": "SpaceX 發射 OneWeb Launch #21，首批 32 顆更新衛星入軌",
+      "summary": "Airbus 確認 32 顆 OneWeb 更新衛星進入低地球軌道；這是 Eutelsat 669 顆更新計畫的第一批。",
+      "detail": "Eutelsat 公告由 SpaceX Falcon 9 從范登堡太空軍基地發射，官方目標為 12/7 07:50 PST（台北 23:50），不是實測起飛時間。Airbus 隨後確認 32 顆入軌，未在該公告宣布商轉。669 是更新計畫的訂購總數；既有 OneWeb 星座官方概述逾 600 顆，兩種口徑不能相加。未公布下一批任務的日期與載具。",
+      "sources": [
+        {
+          "label": "Airbus 32 顆入軌確認",
+          "url": "https://www.airbus.com/en/newsroom/stories/2026-12-oneweb-launch-32-airbus-built-satellites-strengthen-european-space-autonomy",
+          "type": "官方"
+        },
+        {
+          "label": "Eutelsat OneWeb Launch #21 任務說明",
+          "url": "https://www.eutelsat.com/mediacentre/blog/oneweb-launch-21",
+          "type": "官方"
+        }
+      ]
+    },
+    {
+      "id": "bo-series-a-new-glenn-terawave-20261207",
+      "date": "2026-12-07",
+      "company": "Blue Origin",
+      "program": "New Glenn／TeraWave／Project Sunrise",
+      "category": "重大里程碑／外部融資",
+      "status": "首輪外部募資逾 100 億美元",
+      "tone": "positive",
+      "title": "Blue Origin 首輪外部募資逾 100 億美元，支援 New Glenn 與星座計畫",
+      "summary": "Blue Origin 公告 A 輪超額認購，由 Coatue 與 Jeff Bezos 領投，資金將用於提高 New Glenn 發射頻率及推進兩項星座計畫。",
+      "detail": "Blue Origin 於 12/7 宣布完成首輪外部募資，金額超過 100 億美元，公司估值超過 1,400 億美元，仍為私人公司。官方將資金用途連結至 New Glenn 發射，以及 TeraWave 和 Project Sunrise 的製造、部署。公告未新增發射日期或衛星在軌數。",
+      "sources": [
+        {
+          "label": "Blue Origin A 輪募資官方公告",
+          "url": "https://www.blueorigin.com/news/blue-origin-raises-more-than-10-billion-in-series-a",
+          "type": "官方"
+        }
+      ]
+    },
+    {
+      "id": "sx-tsla-combination-review-ended-20261207",
+      "date": "2026-12-07",
+      "company": "SpaceX",
+      "program": "SpaceX／Tesla 潛在交易",
+      "category": "監管申報／重大交易",
+      "status": "終止合併評估",
+      "tone": "watch",
+      "title": "SpaceX 與 Tesla 終止潛在合併討論",
+      "summary": "雙方 8-K 表示未就價格及其他條件達成協議，停止合併討論並解散相關特別委員會。",
+      "detail": "SpaceX 與 Tesla 於 12/7 分別向 SEC 提交 8-K。SpaceX 表示將繼續執行獨立發展策略。這是企業交易狀態變更，兩份申報未宣布發射、衛星部署或排程調整。",
+      "sources": [
+        {
+          "label": "SEC：SpaceX 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm",
+          "type": "官方"
+        },
+        {
+          "label": "SEC：Tesla 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
+          "type": "官方"
+        }
+      ]
+    },
     {
       "id": "sx-oneweb5-faa-window-revision-20261206",
       "date": "2026-12-06",
