@@ -1,6 +1,6 @@
 {
-  "lastVerified": "2026-12-09",
-  "methodology": "Amazon Leo、AST SpaceMobile、Planet、BlackSky、Spire、Globalstar、MDA CHORUS 與 OneWeb 更新計畫採公司官方任務、投資人關係或監管申報資料；Starlink 採 Jonathan McDowell 的第三方 Total Working 軌道統計。下一次任務只採官方窗口，未公布確切日期時不以第三方預測補值。不同計畫的總量、來源日與統計口徑不同，不應直接互相比較。",
+  "lastVerified": "2026-12-10",
+  "methodology": "Amazon Leo、AST SpaceMobile、Planet、BlackSky、Spire、Globalstar、MDA CHORUS、OneWeb 更新計畫與 Equatys 採公司官方任務、投資人關係或監管申報資料；Starlink 採 Jonathan McDowell 的第三方 Total Working 軌道統計。下一次任務只採官方窗口，未公布確切日期時不以第三方預測補值。不同計畫的總量、來源日與統計口徑不同，不應直接互相比較。",
   "items": [
     {
       "id": "starlink",
@@ -398,6 +398,40 @@
         {
           "label": "首批已入軌",
           "value": 32
+        }
+      ]
+    },
+    {
+      "id": "equatys-initial",
+      "name": "Equatys 首批部署",
+      "company": "Equatys／Viasat、Space42",
+      "current": 0,
+      "displayValue": "0 / 160",
+      "metric": "本公告可核實已入軌 0；160 為首批採購量，非星座在役總數",
+      "currentAsOf": "2026-12-09",
+      "baseline": 0,
+      "baselineAsOf": "2026-12-09",
+      "goal": 160,
+      "accent": "violet",
+      "source": "https://www.viasat.com/news/latest-news/corporate/2026/space42-and-viasat-incorporate-equatys/",
+      "sourceClass": "Viasat／Space42 公司官方公告",
+      "lastChecked": "2026-12-10",
+      "deployment": {
+        "totalLabel": "首批採購中已確認入軌",
+        "nextMission": "首批衛星發射（班次未公布）",
+        "nextLaunchDate": null,
+        "nextLaunchDisplay": "待官方公告",
+        "nextStatus": "已啟動採購；2029 年底前為商轉目標，不是發射窗口。",
+        "nextVehicle": "待官方公告",
+        "nextSourceLabel": "Space42／Equatys 官方公告",
+        "nextSource": "https://space42.ai/en/press-release/2026/space42-and-viasat-incorporate-equatys/",
+        "scheduleConfidence": "首班日期和發射載具均未公布"
+      },
+      "breakdownLabel": "首批採購（非已入軌）",
+      "breakdown": [
+        {
+          "label": "已核准採購",
+          "value": 160
         }
       ]
     }

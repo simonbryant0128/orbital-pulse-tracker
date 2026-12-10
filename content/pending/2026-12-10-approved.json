@@ -1,0 +1,20 @@
+{
+  "state": "approved-source-snapshot",
+  "checkedDate": "2026-12-10",
+  "events": [
+    {
+      "id": "vsat-equatys-incorporation-procurement-20261209",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-10"
+    }
+  ],
+  "deployments": [
+    {
+      "id": "equatys-initial",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-10"
+    }
+  ]
+}
