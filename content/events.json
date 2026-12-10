@@ -1,6 +1,35 @@
 {
-  "lastVerified": "2026-12-09",
+  "lastVerified": "2026-12-10",
   "events": [
+    {
+      "id": "vsat-equatys-incorporation-procurement-20261209",
+      "date": "2026-12-09",
+      "company": "Viasat",
+      "program": "Equatys／D2D 與 MSS",
+      "category": "合作／衛星採購",
+      "status": "合資成立；首批採購 160 顆",
+      "tone": "positive",
+      "title": "Viasat 與 Space42 成立 Equatys，首批採購 160 顆衛星",
+      "summary": "Viasat 獲選為主承包商，合約上限 26 億美元，涵蓋首批 160 顆衛星與地面系統；目前尚未公告入軌。",
+      "detail": "12/9 雙方宣布在愛爾蘭成立 Equatys。董事會核准首批採購，兩家創辦方各投入首筆 2 億美元，與最高 10 億美元創辦方股權承諾不同。160 顆是首批採購量；可擴充至 2,800 顆是架構上限，兩者均非已入軌數。Equatys 預期於 2029 年底前提供商業服務，未公布首班發射日期、時間窗或載具。",
+      "sources": [
+        {
+          "label": "Viasat／Equatys 成立公告",
+          "url": "https://www.viasat.com/news/latest-news/corporate/2026/space42-and-viasat-incorporate-equatys/",
+          "type": "官方"
+        },
+        {
+          "label": "Space42／Equatys 成立公告",
+          "url": "https://space42.ai/en/press-release/2026/space42-and-viasat-incorporate-equatys/",
+          "type": "官方"
+        },
+        {
+          "label": "Viasat 主承包合約公告",
+          "url": "https://investors.viasat.com/news-releases/news-release-details/viasat-awarded-26-billion-equatys-prime-technology-contract",
+          "type": "官方"
+        }
+      ]
+    },
     {
       "id": "sx-oneweb21-deployed-20261207",
       "date": "2026-12-07",

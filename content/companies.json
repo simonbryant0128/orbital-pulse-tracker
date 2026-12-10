@@ -1,5 +1,5 @@
 {
-  "lastVerified": "2026-12-09",
+  "lastVerified": "2026-12-10",
   "items": [
     {
       "id": "spacex",
@@ -51,9 +51,9 @@
       "name": "Viasat",
       "ticker": "VSAT",
       "focus": "GEO／多軌衛星通訊 · NTN",
-      "status": "取得太空軍 SDN-B 首張 1.15 億美元任務單，另入選 NASA NEXUS Phase 1",
+      "status": "與 Space42 成立 Equatys；首批 160 顆採購合約上限 26 億美元",
       "statusTone": "positive",
-      "source": "https://investors.viasat.com/news-releases/news-release-details/viasat-selected-us-space-force-partnership-golden-dome-america"
+      "source": "https://www.viasat.com/news/latest-news/corporate/2026/space42-and-viasat-incorporate-equatys/"
     },
     {
       "id": "firefly-aerospace",
