@@ -5,10 +5,10 @@
       "name": "Starship",
       "company": "SpaceX",
       "vehicle": "Starship V3",
-      "status": "下一次試飛待公告",
+      "status": "佛州首飛準備；日期待公告",
       "statusTone": "watch",
-      "headline": "下一次試飛尚無已核對時間",
-      "detail": "先前 Flight 15 的排程已過。舊窗口僅保留於歷史，不作為下一次試飛日期，也不以計畫酬載推算已運作衛星。",
+      "headline": "Super Heavy 抵達甘迺迪太空中心",
+      "detail": "SpaceX 已確認 Super Heavy 抵達甘迺迪太空中心，但未公布佛州首飛日期或官方窗口。先前 Flight 15 的排程僅保留於歷史，不用來推算下一次試飛或在軌總量。",
       "stages": [
         {
           "label": "V3 地面驗證",
@@ -17,10 +17,14 @@
         {
           "label": "Flight 14 發射",
           "state": "complete"
+        },
+        {
+          "label": "Super Heavy 抵達甘迺迪太空中心",
+          "state": "complete"
         }
       ],
       "next": "下一次試飛｜待官方公告",
-      "source": "https://www.spacex.com/launches"
+      "source": "https://x.com/SpaceX/status/2132196745656356975"
     },
     {
       "id": "neutron",
