@@ -1,0 +1,25 @@
+{
+  "state": "approved-source-snapshot",
+  "checkedDate": "2026-12-14",
+  "events": [
+    {
+      "id": "sx-ussf321-launch-20261214",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-14"
+    },
+    {
+      "id": "sx-starship-super-heavy-ksc-arrival-20261214",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-14"
+    },
+    {
+      "id": "rklb-blizzard-faa-window-revision-20261214",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-14"
+    }
+  ],
+  "deployments": []
+}

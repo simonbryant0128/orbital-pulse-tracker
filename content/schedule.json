@@ -1,6 +1,16 @@
 {
-  "lastVerified": "2026-12-09",
+  "lastVerified": "2026-12-14",
   "items": [
+    {
+      "id": "rklb-blizzard-faa-window-revision-20261214",
+      "company": "Rocket Lab",
+      "mission": "Blizzard",
+      "window": "12/15 UTC（台北 12/16；FAA 空域）",
+      "bucket": "30d",
+      "confidence": "FAA 12/14 作業規劃；非業者確認的發射日期",
+      "vehicle": "FAA 公告未列載具",
+      "source": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12142026&advn=18&facId=DCC"
+    },
     {
       "id": "fly-blue-ghost-south-pole-cdr-20261201",
       "company": "Firefly Aerospace",

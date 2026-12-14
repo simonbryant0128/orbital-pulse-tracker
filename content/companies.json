@@ -1,14 +1,14 @@
 {
-  "lastVerified": "2026-12-10",
+  "lastVerified": "2026-12-14",
   "items": [
     {
       "id": "spacex",
       "name": "SpaceX",
       "ticker": "SPCX",
       "focus": "發射服務 · Starlink · Starship",
-      "status": "OneWeb 首批 32 顆更新衛星已入軌",
+      "status": "Super Heavy 已抵達甘迺迪太空中心；佛州首飛未定",
       "statusTone": "positive",
-      "source": "https://www.airbus.com/en/newsroom/stories/2026-12-oneweb-launch-32-airbus-built-satellites-strengthen-european-space-autonomy"
+      "source": "https://x.com/SpaceX/status/2132196745656356975"
     },
     {
       "id": "rocket-lab",

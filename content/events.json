@@ -1,6 +1,68 @@
 {
-  "lastVerified": "2026-12-10",
+  "lastVerified": "2026-12-14",
   "events": [
+    {
+      "id": "sx-ussf321-launch-20261214",
+      "date": "2026-12-14",
+      "company": "SpaceX",
+      "program": "Falcon 9／USSF-321",
+      "category": "發射",
+      "status": "已發射；未公開酬載結果",
+      "tone": "positive",
+      "title": "SpaceX Falcon 9 發射 USSF-321 任務",
+      "summary": "美國太空軍公開資料確認 Falcon 9 於美西 12/13、台北 12/14 自范登堡升空。",
+      "detail": "美國太空軍的官方影像說明確認 USSF-321 任務由 Falcon 9 自范登堡發射；SpaceX 任務頁可查閱本次任務資訊。官方公開資料沒有提供酬載數量或分離結果，因此僅記錄已發射，不增加任何星座的部署總數。",
+      "sources": [
+        {
+          "label": "美國太空軍官方發射紀錄",
+          "url": "https://www.dvidshub.net/image/10155601/vandenberg-supports-84th-launch-2026",
+          "type": "官方"
+        },
+        {
+          "label": "SpaceX USSF-321 任務頁",
+          "url": "https://www.spacex.com/launches/ussf321",
+          "type": "官方"
+        }
+      ]
+    },
+    {
+      "id": "sx-starship-super-heavy-ksc-arrival-20261214",
+      "date": "2026-12-14",
+      "company": "SpaceX",
+      "program": "Starship／佛州首飛準備",
+      "category": "重大里程碑／整備",
+      "status": "助推器已抵達；首飛未定",
+      "tone": "positive",
+      "title": "Starship 的 Super Heavy 抵達甘迺迪太空中心",
+      "summary": "SpaceX 確認 Super Heavy 抵達 NASA 甘迺迪太空中心，是佛州首飛前的準備里程碑。",
+      "detail": "SpaceX 於美東 12/13 14:31（台北 12/14 03:31）公布抵達消息。公告確認助推器抵達佛州，未公布佛州首飛日期、確切時間窗或任務編號；也不代表發射或測試已完成。",
+      "sources": [
+        {
+          "label": "SpaceX 官方抵達公告",
+          "url": "https://x.com/SpaceX/status/2132196745656356975",
+          "type": "官方"
+        }
+      ]
+    },
+    {
+      "id": "rklb-blizzard-faa-window-revision-20261214",
+      "date": "2026-12-14",
+      "company": "Rocket Lab",
+      "program": "Blizzard",
+      "category": "排程／空域公告",
+      "status": "FAA 主窗口改至 12/15 UTC",
+      "tone": "watch",
+      "title": "FAA 更新 Rocket Lab Blizzard 空域規劃",
+      "summary": "FAA 第 018 號公告將 Blizzard 主空域窗口移至 12/15 UTC（台北 12/16），不是業者確認的起飛時間。",
+      "detail": "FAA 12/14 作業公告將原列 12/14 UTC 的主空域窗口改為 12/15 UTC。公告是空域作業規劃，不等於 Rocket Lab 已承諾發射日，也不表示任務已起飛或有衛星入軌。",
+      "sources": [
+        {
+          "label": "FAA 12/14 第 018 號作業公告",
+          "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12142026&advn=18&facId=DCC",
+          "type": "官方"
+        }
+      ]
+    },
     {
       "id": "vsat-equatys-incorporation-procurement-20261209",
       "date": "2026-12-09",
