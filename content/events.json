@@ -1,6 +1,97 @@
 {
-  "lastVerified": "2026-12-14",
+  "lastVerified": "2026-12-15",
   "events": [
+  {
+    "id": "rklb-blizzard-faa-window-revision-20261215",
+    "date": "2026-12-15",
+    "company": "Rocket Lab",
+    "program": "Blizzard",
+    "category": "排程／空域公告",
+    "status": "FAA 主窗口改至 12/16 UTC",
+    "tone": "watch",
+    "title": "FAA 再次更新 Rocket Lab Blizzard 空域規劃",
+    "summary": "FAA 第 091 號公告將 Blizzard 主空域窗口改至 12/16 UTC（台北 12/17 起），不是業者確認的發射時間。",
+    "detail": "FAA 第 091 號作業公告於 12/14 22:35 UTC 公布，將上一版的主空域窗口由 12/15 UTC 改至 12/16 UTC，備用日期為 12/17 UTC。這是空域作業規劃，不代表已發射，也未確認任何衛星部署。",
+    "sources": [
+      {
+        "label": "FAA 12/14 第 091 號作業公告",
+        "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12142026&advn=91",
+        "type": "官方"
+      }
+    ]
+  },
+  {
+    "id": "amazon-leo-lf04-window-20261215",
+    "date": "2026-12-15",
+    "company": "Amazon Leo",
+    "program": "Amazon Leo／LF-04",
+    "category": "排程／計畫部署",
+    "status": "官方目標 12/19；24 顆尚未發射",
+    "tone": "watch",
+    "title": "Amazon Leo LF‑04 排定 12/19，預計發射 24 顆衛星",
+    "summary": "Amazon 與 SpaceX 列出的 LF‑04 目標窗口為台北 12/19 16:53 起；FAA 本次公告亦列入對應空域規劃。",
+    "detail": "Amazon 的任務頁列出 LF‑04 預定由 SpaceX Falcon 9 搭載 24 顆衛星，自佛州卡納維爾角升空。SpaceX 公開排程列出 12/19 08:53–11:18 UTC（台北 16:53–19:18）；FAA 12/14 第 091 號公告列的是空域作業窗口，與業者發射窗口口徑不同。這 24 顆是計畫酬載，尚未納入累計部署數。",
+    "sources": [
+      {
+        "label": "Amazon Leo 官方任務更新",
+        "url": "https://www.aboutamazon.com/news/innovation-at-amazon/project-kuiper-satellite-rocket-launch-progress-updates",
+        "type": "官方"
+      },
+      {
+        "label": "SpaceX 官方發射排程",
+        "url": "https://www.spacex.com/?os=f",
+        "type": "官方"
+      },
+      {
+        "label": "FAA 12/14 第 091 號作業公告",
+        "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12142026&advn=91",
+        "type": "官方"
+      }
+    ]
+  },
+  {
+    "id": "rklb-insight-in-shining-armor-20261214",
+    "date": "2026-12-14",
+    "company": "Rocket Lab",
+    "program": "Electron／Insight In Shining Armor",
+    "category": "發射／衛星部署",
+    "status": "1 顆已入軌；客戶未公開",
+    "tone": "positive",
+    "title": "Rocket Lab Electron 完成 Insight In Shining Armor，部署 1 顆衛星",
+    "summary": "Rocket Lab 確認任務把一顆商業地球觀測衛星送入低軌；未公開客戶或衛星名稱。",
+    "detail": "Electron 於紐西蘭 12/15 01:34（台北 12/14 20:34）從 Launch Complex 1 升空，部署一顆商業地球觀測衛星。Rocket Lab 將這次任務列為公司第 102 次任務、2026 年第 23 次發射。官方未公開客戶與衛星名稱，因此不計入任何特定星座，也不視為商轉。",
+    "sources": [
+      {
+        "label": "Rocket Lab 任務成功公告",
+        "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/mission-success-rocket-lab-launches-102nd-electron-mission-and",
+        "type": "官方"
+      },
+      {
+        "label": "Rocket Lab 官方任務頁",
+        "url": "https://rocketlabcorp.com/missions/launches/insight-in-shining-armor/",
+        "type": "官方"
+      }
+    ]
+  },
+  {
+    "id": "pl-brasil-mais-renewal-20261214",
+    "date": "2026-12-14",
+    "company": "Planet Labs",
+    "program": "Brasil MAIS／地球觀測服務",
+    "category": "合約／續約擴大",
+    "status": "多年期續約並擴大",
+    "tone": "positive",
+    "title": "Planet Labs 與巴西聯邦警察續約並擴大衛星影像服務",
+    "summary": "Planet 宣布透過 SCCON Geospatial 延續並擴大 Brasil MAIS，為巴西提供高頻衛星影像。",
+    "detail": "Planet 與在地夥伴 SCCON Geospatial 將繼續提供每日 PlanetScope 監測、高解析度影像任務及 Planet Mosaics。依 Planet 公告，服務涵蓋近 800 個公共機構。公告未列合約金額或確切年數；這是資料服務合約，並非新衛星發射或部署。",
+    "sources": [
+      {
+        "label": "Planet Labs 官方續約公告",
+        "url": "https://investors.planet.com/news/news-details/2026/Brazilian-Federal-Police-Renews--Expands-Multi-Year-Contract-with-Planet-to-Provide-High-Frequency-Satellite-Monitoring-Across-Brazil/default.aspx",
+        "type": "官方"
+      }
+    ]
+  },
     {
       "id": "sx-ussf321-launch-20261214",
       "date": "2026-12-14",

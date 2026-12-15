@@ -1,5 +1,5 @@
 {
-  "lastVerified": "2026-12-10",
+  "lastVerified": "2026-12-15",
   "methodology": "Amazon Leo、AST SpaceMobile、Planet、BlackSky、Spire、Globalstar、MDA CHORUS、OneWeb 更新計畫與 Equatys 採公司官方任務、投資人關係或監管申報資料；Starlink 採 Jonathan McDowell 的第三方 Total Working 軌道統計。下一次任務只採官方窗口，未公布確切日期時不以第三方預測補值。不同計畫的總量、來源日與統計口徑不同，不應直接互相比較。",
   "items": [
     {
@@ -72,17 +72,17 @@
       "accent": "violet",
       "source": "https://www.aboutamazon.com/news/innovation-at-amazon/project-kuiper-satellite-rocket-launch-progress-updates",
       "sourceClass": "官方任務公告加總",
-      "lastChecked": "2026-11-25",
+      "lastChecked": "2026-12-15",
       "deployment": {
         "totalLabel": "累計已部署（任務加總）",
-        "nextMission": "下一批 Amazon Leo 衛星",
-        "nextLaunchDate": null,
-        "nextLaunchDisplay": "待官方公告",
-        "nextStatus": "LE-04 已部署 36 顆；LV-01 未入軌，不納入累計。先前 LV-02 的相對時程以 LV-01 正常完成為前提，未當作現行排程。",
-        "nextVehicle": "待官方公告",
+        "nextMission": "LF-04（Leo Falcon 4）",
+        "nextLaunchDate": "2026-12-19",
+        "nextLaunchDisplay": "12/19 16:53–19:18（台北，官方目標）",
+        "nextStatus": "Amazon 與 SpaceX 公布的目標窗口；預定搭載 24 顆，未入軌，不計入累計已部署 432 顆。",
+        "nextVehicle": "SpaceX Falcon 9",
         "nextSourceLabel": "Amazon Leo 官方任務更新",
         "nextSource": "https://www.aboutamazon.com/news/innovation-at-amazon/project-kuiper-satellite-rocket-launch-progress-updates",
-        "scheduleConfidence": "未公布下一班或確切日期"
+        "scheduleConfidence": "業者官方目標窗口；可變動，待實際發射確認"
       },
       "breakdownLabel": "截至 2026-11-24 已部署組成（不含 LV-01）",
       "breakdown": [
