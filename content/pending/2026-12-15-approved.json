@@ -1,0 +1,38 @@
+{
+  "state": "approved-source-snapshot",
+  "checkedDate": "2026-12-15",
+  "events": [
+    {
+      "id": "rklb-insight-in-shining-armor-20261214",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-15"
+    },
+    {
+      "id": "pl-brasil-mais-renewal-20261214",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-15"
+    },
+    {
+      "id": "rklb-blizzard-faa-window-revision-20261215",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-15"
+    },
+    {
+      "id": "amazon-leo-lf04-window-20261215",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-15"
+    }
+  ],
+  "deployments": [
+    {
+      "id": "amazon-leo",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-15"
+    }
+  ]
+}
