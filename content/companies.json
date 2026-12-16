@@ -1,5 +1,5 @@
 {
-  "lastVerified": "2026-12-15",
+  "lastVerified": "2026-12-16",
   "items": [
     {
       "id": "spacex",
@@ -15,9 +15,9 @@
       "name": "Rocket Lab",
       "ticker": "RKLB",
       "focus": "Electron · HASTE · Neutron · 太空系統",
-      "status": "第 100 次 Electron 成功部署 YAMATSUMI-II；Neutron 積壓 16 次",
+      "status": "收購 Iridium 獲 FCC 核准；預期 12/17 左右交割，仍待其餘條件",
       "statusTone": "positive",
-      "source": "https://investors.rocketlabcorp.com/node/13556/pdf"
+      "source": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002424/g086076_ex99-1.htm"
     },
     {
       "id": "blue-origin",
@@ -51,9 +51,9 @@
       "name": "Viasat",
       "ticker": "VSAT",
       "focus": "GEO／多軌衛星通訊 · NTN",
-      "status": "與 Space42 成立 Equatys；首批 160 顆採購合約上限 26 億美元",
+      "status": "與 ESA 簽署 ELEOSYS 低軌直連技術合作；發射日未公布",
       "statusTone": "positive",
-      "source": "https://www.viasat.com/news/latest-news/corporate/2026/space42-and-viasat-incorporate-equatys/"
+      "source": "https://www.viasat.com/news/latest-news/corporate/2026/esa-viasat-launch-eleosys-d2d-technology-europe/"
     },
     {
       "id": "firefly-aerospace",
@@ -78,9 +78,9 @@
       "name": "Iridium",
       "ticker": "IRDM",
       "focus": "全球 LEO 通訊 · IoT · PNT",
-      "status": "揭露 EMSS 展延至 2027/3；Rocket Lab 收購案仍待監管",
+      "status": "Rocket Lab 收購案已取得必要監管核准；尚未交割",
       "statusTone": "positive",
-      "source": "https://investor.iridium.com/2026-10-20-Iridium-Announces-Third-Quarter-2026-Results"
+      "source": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002424/g086076_ex99-1.htm"
     },
     {
       "id": "planet-labs",
