@@ -1,6 +1,59 @@
 {
-  "lastVerified": "2026-12-15",
+  "lastVerified": "2026-12-16",
   "events": [
+    {
+      "id": "irdm-rklb-acquisition-fcc-20261215",
+      "date": "2026-12-16",
+      "company": "Iridium",
+      "program": "Rocket Lab 收購 Iridium",
+      "category": "監管／收購",
+      "status": "FCC 核准；仍待交割",
+      "tone": "positive",
+      "title": "FCC 核准 Rocket Lab 收購 Iridium",
+      "summary": "Rocket Lab 確認已取得所需監管核准，預期於 12/17 左右交割；交易尚未完成。",
+      "detail": "Rocket Lab 於美東 12/15 16:10（台北 12/16 05:10）公告，FCC 已核准先前披露的 Iridium 收購案。公司稱已取得所有必要監管核准，預期 12/17 左右交割，仍須滿足其餘慣例交割條件。這是監管進展，不是已完成收購，也沒有新增發射或衛星部署。",
+      "sources": [
+        {
+          "label": "Rocket Lab 公告（SEC 附件）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002424/g086076_ex99-1.htm",
+          "type": "官方"
+        },
+        {
+          "label": "Rocket Lab Form 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002424/g086076_8k.htm",
+          "type": "官方"
+        },
+        {
+          "label": "Rocket Lab 原始新聞稿及發布時間",
+          "url": "https://rss.globenewswire.com/news-release/2026/12/15/3422149/0/en/fcc-approves-rocket-lab-s-acquisition-of-iridium-communications.html",
+          "type": "官方"
+        }
+      ]
+    },
+    {
+      "id": "vsat-esa-eleosys-partnership-20261215",
+      "date": "2026-12-15",
+      "company": "Viasat",
+      "program": "ELEOSYS／衛星直連裝置",
+      "category": "合作／技術開發",
+      "status": "已簽約；發射日期未公布",
+      "tone": "positive",
+      "title": "ESA 與 Viasat 簽署 ELEOSYS 低軌衛星直連合作",
+      "summary": "雙方啟動多年期合作，開發可與地面網路互通的低軌衛星直連裝置與行動衛星服務技術。",
+      "detail": "ESA 與 Viasat 於 12/15 宣布在倫敦簽署公私協力合約，將與歐洲夥伴共同開發低軌衛星直連裝置（D2D）及行動衛星服務所需的太空、地面與應用技術。英國太空總署和瑞士太空辦公室提供資金。相關技術可支援 Equatys 未來的基礎設施；兩方公告未公布首班任務、發射載具、時間窗或衛星數，不能視為已部署。",
+      "sources": [
+        {
+          "label": "ESA ELEOSYS 官方公告",
+          "url": "https://www.esa.int/articles/esa-and-viasat-accelerate-direct-to-device-connectivity-for-europe",
+          "type": "官方"
+        },
+        {
+          "label": "Viasat ELEOSYS 官方公告",
+          "url": "https://www.viasat.com/news/latest-news/corporate/2026/esa-viasat-launch-eleosys-d2d-technology-europe/",
+          "type": "官方"
+        }
+      ]
+    },
   {
     "id": "rklb-blizzard-faa-window-revision-20261215",
     "date": "2026-12-15",

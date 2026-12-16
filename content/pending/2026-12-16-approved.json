@@ -1,0 +1,19 @@
+{
+  "state": "approved-source-snapshot",
+  "checkedDate": "2026-12-16",
+  "events": [
+    {
+      "id": "irdm-rklb-acquisition-fcc-20261215",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-16"
+    },
+    {
+      "id": "vsat-esa-eleosys-partnership-20261215",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-16"
+    }
+  ],
+  "deployments": []
+}
