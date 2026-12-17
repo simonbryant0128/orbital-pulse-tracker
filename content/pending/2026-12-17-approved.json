@@ -1,0 +1,31 @@
+{
+  "state": "approved-source-snapshot",
+  "checkedDate": "2026-12-17",
+  "events": [
+    {
+      "id": "rklb-blizzard-launch-faa-confirmed-20261217",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-17"
+    },
+    {
+      "id": "sx-starship-flight16-faa-window-20261217",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-17"
+    },
+    {
+      "id": "sx-15-21-faa-window-20261217",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-17"
+    },
+    {
+      "id": "irdm-rklb-merger-nasdaq-trading-plan-20261217",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-17"
+    }
+  ],
+  "deployments": []
+}

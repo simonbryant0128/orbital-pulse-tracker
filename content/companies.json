@@ -1,14 +1,14 @@
 {
-  "lastVerified": "2026-12-16",
+  "lastVerified": "2026-12-17",
   "items": [
     {
       "id": "spacex",
       "name": "SpaceX",
       "ticker": "SPCX",
       "focus": "發射服務 · Starlink · Starship",
-      "status": "Super Heavy 已抵達甘迺迪太空中心；佛州首飛未定",
-      "statusTone": "positive",
-      "source": "https://x.com/SpaceX/status/2132196745656356975"
+      "status": "FAA 列出德州 Starship Flight 16 空域窗口；佛州首飛仍未定",
+      "statusTone": "watch",
+      "source": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12162026&advn=115&facId=DCC"
     },
     {
       "id": "rocket-lab",
@@ -78,9 +78,9 @@
       "name": "Iridium",
       "ticker": "IRDM",
       "focus": "全球 LEO 通訊 · IoT · PNT",
-      "status": "Rocket Lab 收購案已取得必要監管核准；尚未交割",
-      "statusTone": "positive",
-      "source": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002424/g086076_ex99-1.htm"
+      "status": "Nasdaq 公告 IRDM 合併相關交易安排；交割尚待公司確認",
+      "statusTone": "watch",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-941"
     },
     {
       "id": "planet-labs",
