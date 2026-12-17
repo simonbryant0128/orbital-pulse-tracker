@@ -5,10 +5,10 @@
       "name": "Starship",
       "company": "SpaceX",
       "vehicle": "Starship V3",
-      "status": "佛州首飛準備；日期待公告",
+      "status": "德州 Flight 16 空域已排定；佛州首飛未定",
       "statusTone": "watch",
-      "headline": "Super Heavy 抵達甘迺迪太空中心",
-      "detail": "SpaceX 已確認 Super Heavy 抵達甘迺迪太空中心，但未公布佛州首飛日期或官方窗口。先前 Flight 15 的排程僅保留於歷史，不用來推算下一次試飛或在軌總量。",
+      "headline": "FAA 列出 Starbase Flight 16 空域窗口",
+      "detail": "FAA 作業公告列出台北 12/21 05:00–06:55 為德州 Flight 16 的主空域窗口。這不是佛州首飛，也不代表已發射或有衛星入軌。Super Heavy 抵達甘迺迪太空中心的進展保留，佛州首飛日期仍未公告。",
       "stages": [
         {
           "label": "V3 地面驗證",
@@ -21,10 +21,14 @@
         {
           "label": "Super Heavy 抵達甘迺迪太空中心",
           "state": "complete"
+        },
+        {
+          "label": "德州 Flight 16（FAA 空域窗口）",
+          "state": "upcoming"
         }
       ],
-      "next": "下一次試飛｜待官方公告",
-      "source": "https://x.com/SpaceX/status/2132196745656356975"
+      "next": "台北 12/21 05:00–06:55｜FAA 空域，非確認起飛",
+      "source": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12162026&advn=115&facId=DCC"
     },
     {
       "id": "neutron",

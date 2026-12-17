@@ -1,16 +1,6 @@
 {
-  "lastVerified": "2026-12-15",
+  "lastVerified": "2026-12-17",
   "items": [
-    {
-      "id": "rklb-blizzard-faa-window-revision-20261215",
-      "company": "Rocket Lab",
-      "mission": "Blizzard",
-      "window": "12/16 UTC（台北 12/17 起；FAA 空域）",
-      "bucket": "30d",
-      "confidence": "FAA 12/14 第 091 號公告；非業者確認的發射日期",
-      "vehicle": "FAA 公告未列載具",
-      "source": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12142026&advn=91"
-    },
     {
       "id": "amazon-leo-lf04-window-20261215",
       "company": "Amazon Leo",
@@ -20,6 +10,26 @@
       "confidence": "業者官方目標窗口；可變動，待實際發射確認",
       "vehicle": "SpaceX Falcon 9",
       "source": "https://www.aboutamazon.com/news/innovation-at-amazon/project-kuiper-satellite-rocket-launch-progress-updates"
+    },
+    {
+      "id": "sx-15-21-faa-window-20261217",
+      "company": "SpaceX",
+      "mission": "SpaceX 15‑21（FAA 標識）",
+      "window": "12/20 00:35–05:18（台北；FAA 空域）",
+      "bucket": "30d",
+      "confidence": "FAA 空域作業窗口；非業者確認的發射時刻",
+      "vehicle": "FAA 公告未列載具",
+      "source": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12162026&advn=115&facId=DCC"
+    },
+    {
+      "id": "sx-starship-flight16-faa-window-20261217",
+      "company": "SpaceX",
+      "mission": "Starship Flight 16／Starbase",
+      "window": "12/21 05:00–06:55（台北；FAA 空域）",
+      "bucket": "30d",
+      "confidence": "FAA 空域作業窗口；非起飛或執照核准確認",
+      "vehicle": "Starship",
+      "source": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12162026&advn=115&facId=DCC"
     },
     {
       "id": "fly-blue-ghost-south-pole-cdr-20261201",
