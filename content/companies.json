@@ -1,5 +1,5 @@
 {
-  "lastVerified": "2026-12-17",
+  "lastVerified": "2026-12-18",
   "items": [
     {
       "id": "spacex",
@@ -15,9 +15,9 @@
       "name": "Rocket Lab",
       "ticker": "RKLB",
       "focus": "Electron · HASTE · Neutron · 太空系統",
-      "status": "收購 Iridium 獲 FCC 核准；預期 12/17 左右交割，仍待其餘條件",
+      "status": "已完成收購 Iridium；66 顆為既有通訊星座，非新增部署",
       "statusTone": "positive",
-      "source": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002424/g086076_ex99-1.htm"
+      "source": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-completes-iridium-acquisition-creating-end-end-space"
     },
     {
       "id": "blue-origin",
@@ -78,9 +78,9 @@
       "name": "Iridium",
       "ticker": "IRDM",
       "focus": "全球 LEO 通訊 · IoT · PNT",
-      "status": "Nasdaq 公告 IRDM 合併相關交易安排；交割尚待公司確認",
-      "statusTone": "watch",
-      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-941"
+      "status": "已併入 Rocket Lab；IRDM 為原掛牌代號",
+      "statusTone": "positive",
+      "source": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/g086077_8k.htm"
     },
     {
       "id": "planet-labs",
@@ -96,9 +96,9 @@
       "name": "BlackSky",
       "ticker": "BKSY",
       "focus": "Gen-3 · Spectra · 即時地球情報",
-      "status": "宣布收購 EpochGeo，擴展地理空間資料分析；Gen-3 部署數不變",
+      "status": "第六顆 Gen-3 完成首光並開始商轉；下一班未定",
       "statusTone": "positive",
-      "source": "https://blacksky.com/press-releases/blacksky-acquires-epochgeo-to-expand-real-time-intelligence-capabilities-with-ai-enabled-rf-signals-and-multi-source-analytics/"
+      "source": "https://blacksky.com/press-releases/blackskys-newest-gen-3-satellite-delivers-first-light-imagery-within-36-hours-of-launch/"
     },
     {
       "id": "spire-global",

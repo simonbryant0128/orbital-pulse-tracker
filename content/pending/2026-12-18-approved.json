@@ -1,0 +1,32 @@
+{
+  "state": "approved-source-snapshot",
+  "checkedDate": "2026-12-18",
+  "events": [
+    {
+      "id": "rklb-iridium-acquisition-completed-20261217",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-18"
+    },
+    {
+      "id": "bksy-gen3-sixth-first-light-20261217",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-18"
+    },
+    {
+      "id": "sx-ussf491-launch-confirmed-20261217",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-18"
+    }
+  ],
+  "deployments": [
+    {
+      "id": "blacksky-gen3",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-18"
+    }
+  ]
+}
