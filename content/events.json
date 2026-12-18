@@ -1,6 +1,68 @@
 {
-  "lastVerified": "2026-12-17",
+  "lastVerified": "2026-12-18",
   "events": [
+    {
+      "id": "rklb-iridium-acquisition-completed-20261217",
+      "date": "2026-12-17",
+      "company": "Rocket Lab",
+      "program": "Rocket Lab 收購 Iridium",
+      "category": "收購／完成交割",
+      "status": "已完成收購",
+      "tone": "positive",
+      "title": "Rocket Lab 完成收購 Iridium",
+      "summary": "Rocket Lab 12/17 公告收購已完成，SEC 8-K 同日確認；既有 66 顆低軌通訊星座不屬本次新部署。",
+      "detail": "Rocket Lab 於美東 12/17 公告完成收購 Iridium，Form 8-K 確認交割日為 12/17。這是繼 FCC 核准及 Nasdaq 交易安排之後的交割里程碑。公司指出 Iridium 既有星座由 66 顆低軌通訊衛星組成。擴充酬載及下一代星座是後續計畫，公告未公布首班發射或具體時程。",
+      "sources": [
+        {
+          "label": "Rocket Lab 交割官方公告",
+          "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-completes-iridium-acquisition-creating-end-end-space",
+          "type": "官方"
+        },
+        {
+          "label": "SEC Form 8-K：完成收購",
+          "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/g086077_8k.htm",
+          "type": "監管"
+        }
+      ]
+    },
+    {
+      "id": "bksy-gen3-sixth-first-light-20261217",
+      "date": "2026-12-17",
+      "company": "BlackSky",
+      "program": "BlackSky Gen-3",
+      "category": "衛星／首光與商轉",
+      "status": "第六顆首光並進入商業營運",
+      "tone": "positive",
+      "title": "BlackSky 第六顆 Gen‑3 完成首光並開始商轉",
+      "summary": "BlackSky 公告第六顆 Gen‑3 在發射後 36 小時內取得首光並進入商業營運；可核實已入軌數增至 6 顆。",
+      "detail": "BlackSky 於 12/17 公告，第六顆 Gen‑3 在發射後 36 小時內取得首光，並已進入可產生營收的營運。公司列出的首光影像取得時間為 12/16 02:47 UTC，這不是發射時刻。已入軌統計從 5 顆增至 6 顆；不能解讀為六顆均已商轉。公告未列本顆的發射任務、載具或精確起飛時間，也沒有公布下一班日期。",
+      "sources": [
+        {
+          "label": "BlackSky 第六顆 Gen-3 首光官方公告",
+          "url": "https://blacksky.com/press-releases/blackskys-newest-gen-3-satellite-delivers-first-light-imagery-within-36-hours-of-launch/",
+          "type": "官方"
+        }
+      ]
+    },
+    {
+      "id": "sx-ussf491-launch-confirmed-20261217",
+      "date": "2026-12-17",
+      "company": "SpaceX",
+      "program": "USSF-491",
+      "category": "發射／結果",
+      "status": "SpaceX 確認已發射",
+      "tone": "positive",
+      "title": "SpaceX 確認 Falcon 9 已發射 USSF‑491",
+      "summary": "SpaceX 官方任務頁確認 Falcon 9 已由范登堡起飛；不計入任何公開星座的部署總量。",
+      "detail": "SpaceX 官方任務頁確認 Falcon 9 已於台北時間 12/17 起飛，執行 USSF‑491 任務。本追蹤只記錄公司公布的發射結果，不推定酬載數量、部署結果或星座歸屬。",
+      "sources": [
+        {
+          "label": "SpaceX：USSF-491 官方任務頁",
+          "url": "https://www.spacex.com/launches/ussf491",
+          "type": "官方"
+        }
+      ]
+    },
     {
       "id": "rklb-blizzard-launch-faa-confirmed-20261217",
       "date": "2026-12-17",

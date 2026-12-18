@@ -1,5 +1,5 @@
 {
-  "lastVerified": "2026-12-17",
+  "lastVerified": "2026-12-18",
   "items": [
     {
       "id": "amazon-leo-lf04-window-20261215",
@@ -134,12 +134,12 @@
     {
       "id": "blacksky-gen3-additional-20260914",
       "company": "BlackSky",
-      "mission": "追加 Gen-3 衛星",
-      "window": "2026 年底前（未定日）",
-      "bucket": "90plus",
-      "confidence": "官方年底目標／未公布下一班日期",
+      "mission": "追加 Gen-3 衛星（班次未公布）",
+      "window": "待官方公告",
+      "bucket": "tbd",
+      "confidence": "未定日／未公布官方窗口",
       "vehicle": "待官方公告",
-      "source": "https://ir.blacksky.com/news-events/press-releases/news-details/2026/BlackSkys-Fifth-Gen-3-Attains-First-Light-in-Hours-Expanding-Constellation-Capacity-and-Decision-Making-Speed-for-Customers/default.aspx"
+      "source": "https://blacksky.com/press-releases/blackskys-newest-gen-3-satellite-delivers-first-light-imagery-within-36-hours-of-launch/"
     },
     {
       "id": "neutron-first-flight-q4",

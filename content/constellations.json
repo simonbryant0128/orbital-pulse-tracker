@@ -1,5 +1,5 @@
 {
-  "lastVerified": "2026-12-15",
+  "lastVerified": "2026-12-18",
   "methodology": "Amazon Leo、AST SpaceMobile、Planet、BlackSky、Spire、Globalstar、MDA CHORUS、OneWeb 更新計畫與 Equatys 採公司官方任務、投資人關係或監管申報資料；Starlink 採 Jonathan McDowell 的第三方 Total Working 軌道統計。下一次任務只採官方窗口，未公布確切日期時不以第三方預測補值。不同計畫的總量、來源日與統計口徑不同，不應直接互相比較。",
   "items": [
     {
@@ -222,26 +222,26 @@
       "id": "blacksky-gen3",
       "name": "Gen-3",
       "company": "BlackSky",
-      "current": 5,
-      "displayValue": "5",
-      "metric": "Gen-3 已入軌（含第五顆首光；非均已商轉）",
-      "currentAsOf": "2026-09-14",
+      "current": 6,
+      "displayValue": "6",
+      "metric": "Gen-3 已入軌（第六顆已首光並商轉；非均已商轉）",
+      "currentAsOf": "2026-12-17",
       "baseline": 4,
       "baselineAsOf": "2026-03-12",
       "accent": "amber",
-      "source": "https://ir.blacksky.com/news-events/press-releases/news-details/2026/BlackSkys-Fifth-Gen-3-Attains-First-Light-in-Hours-Expanding-Constellation-Capacity-and-Decision-Making-Speed-for-Customers/default.aspx",
+      "source": "https://blacksky.com/press-releases/blackskys-newest-gen-3-satellite-delivers-first-light-imagery-within-36-hours-of-launch/",
       "sourceClass": "公司官方公告",
-      "lastChecked": "2026-11-25",
+      "lastChecked": "2026-12-18",
       "deployment": {
-        "totalLabel": "已入軌／含第五顆首光",
-        "nextMission": "追加 Gen-3 衛星",
+        "totalLabel": "已入軌／含第六顆商轉",
+        "nextMission": "追加 Gen-3 衛星（班次未公布）",
         "nextLaunchDate": null,
-        "nextLaunchDisplay": "2026 年底前（未定日）",
-        "nextStatus": "官方計畫年底前增加衛星；下一班日期與數量未公布。首光不等於五顆均已商轉。",
+        "nextLaunchDisplay": "待官方公告",
+        "nextStatus": "第六顆已商轉；官方未公布下一班任務、載具、日期或時間窗。",
         "nextVehicle": "待官方公告",
-        "nextSourceLabel": "BlackSky 第五顆首光公告",
-        "nextSource": "https://ir.blacksky.com/news-events/press-releases/news-details/2026/BlackSkys-Fifth-Gen-3-Attains-First-Light-in-Hours-Expanding-Constellation-Capacity-and-Decision-Making-Speed-for-Customers/default.aspx",
-        "scheduleConfidence": "官方年底目標／未定日"
+        "nextSourceLabel": "BlackSky 第六顆首光公告（未列新排程）",
+        "nextSource": "https://blacksky.com/press-releases/blackskys-newest-gen-3-satellite-delivers-first-light-imagery-within-36-hours-of-launch/",
+        "scheduleConfidence": "未定日／未公布官方窗口"
       },
       "breakdownLabel": "Gen-3 部署狀態",
       "breakdown": [
@@ -251,6 +251,10 @@
         },
         {
           "label": "第五顆／首光確認",
+          "value": 1
+        },
+        {
+          "label": "第六顆／首光與商轉確認",
           "value": 1
         }
       ]

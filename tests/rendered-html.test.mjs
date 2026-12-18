@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { readFile } from "node:fs/promises";
+import { readHistoricalJson } from "./helpers/verified-baseline.mjs";
 
 const { events: publishedEvents } = JSON.parse(
   await readFile(new URL("../content/events.json", import.meta.url), "utf8"),
@@ -122,7 +123,7 @@ test("publishes September 15 updates with history and deployment definitions int
   assert.match(byId("voyg-avio-ifd-qd-delivery-20260914").detail, /不是火箭已發射/);
   assert.match(byId("bksy-gen3-fifth-firstlight-20260914").detail, /首光不等於五顆均已完成商轉/);
   assert.ok(!byId("vsat-equatys-binding-agreement-review-20260914"));
-  const { items } = JSON.parse(await readFile(new URL("../content/constellations.json", import.meta.url), "utf8"));
+  const { items } = await readHistoricalJson("constellations.json");
   const blacksky = items.find((item) => item.id === "blacksky-gen3");
   assert.equal(blacksky.current, 5);
   assert.equal(blacksky.breakdown.reduce((total, row) => total + row.value, 0), 5);
