@@ -1,5 +1,5 @@
 {
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-19",
   "items": [
     {
       "id": "amazon-leo-lf04-window-20261215",
@@ -12,14 +12,14 @@
       "source": "https://www.aboutamazon.com/news/innovation-at-amazon/project-kuiper-satellite-rocket-launch-progress-updates"
     },
     {
-      "id": "sx-15-21-faa-window-20261217",
+      "id": "sx-15-21-faa-window-revision-20261219",
       "company": "SpaceX",
       "mission": "SpaceX 15‑21（FAA 標識）",
-      "window": "12/20 00:35–05:18（台北；FAA 空域）",
+      "window": "12/21 00:35–05:18（台北；FAA 空域）",
       "bucket": "30d",
       "confidence": "FAA 空域作業窗口；非業者確認的發射時刻",
       "vehicle": "FAA 公告未列載具",
-      "source": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12162026&advn=115&facId=DCC"
+      "source": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12182026&advn=96&facId=DCC"
     },
     {
       "id": "sx-starship-flight16-faa-window-20261217",
@@ -182,14 +182,14 @@
       "source": "https://investors.globalstar.com/news-releases/news-release-details/globalstar-confirms-successful-launch-all-8-hibleo-4-replacement"
     },
     {
-      "id": "planet-next-pelicans",
+      "id": "pl-transporter19-shipment-20261219",
       "company": "Planet Labs",
-      "mission": "追加 Pelican 太空器",
-      "window": "2027（未定日）",
-      "bucket": "90plus",
-      "confidence": "10/20 官方年份窗口",
-      "vehicle": "待官方公告",
-      "source": "https://investors.planet.com/news/news-details/2026/Planet-Launches-Pelican-12-Satellite/default.aspx"
+      "mission": "Transporter‑19／Pelican‑13、Pelican‑14",
+      "window": "待官方公告",
+      "bucket": "tbd",
+      "confidence": "公司確認出貨與任務／確切時間未公布",
+      "vehicle": "SpaceX（公告未列載具型號）",
+      "source": "https://www.businesswire.com/news/home/20261218376601/en/Planet-Ships-Pelican-13-Pelican-14-Tanager-3-and-Flock-4K-to-Launch-Site"
     },
     {
       "id": "ast-next-bluebird",

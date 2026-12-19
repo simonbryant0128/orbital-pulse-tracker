@@ -1,6 +1,68 @@
 {
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-19",
   "events": [
+    {
+      "id": "sx-15-21-faa-window-revision-20261219",
+      "date": "2026-12-19",
+      "company": "SpaceX",
+      "program": "SpaceX／15-21",
+      "category": "排程／空域公告",
+      "status": "FAA 主空域窗口順延一天",
+      "tone": "watch",
+      "title": "FAA 將 SpaceX 15‑21 空域窗口順延一天",
+      "summary": "FAA 將范登堡 15‑21 主空域窗口改至台北 12/21 00:35–05:18；這不是業者確認的起飛時間。",
+      "detail": "FAA 第 096 號公告於 12/18 22:20 UTC（台北 12/19 06:20）發布，將 SpaceX 15‑21 的主空域窗口由 12/19 16:35–21:18 UTC 移至 12/20 16:35–21:18 UTC（台北 12/21 00:35–05:18）。公告未確認起飛時刻、載具或酬載，也不更新任何星座的部署總量。",
+      "sources": [
+        {
+          "label": "FAA 12/18 第 096 號作業公告",
+          "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12182026&advn=96&facId=DCC",
+          "type": "監管"
+        },
+        {
+          "label": "FAA 12/16 第 115 號作業公告（前版）",
+          "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12162026&advn=115&facId=DCC",
+          "type": "監管"
+        }
+      ]
+    },
+    {
+      "id": "pl-transporter19-shipment-20261219",
+      "date": "2026-12-19",
+      "company": "Planet Labs",
+      "program": "Pelican／Tanager／PlanetScope",
+      "category": "衛星／出貨與部署排程",
+      "status": "15 顆已送往發射場；尚未發射",
+      "tone": "positive",
+      "title": "Planet 將 15 顆衛星送往 Transporter‑19 發射場",
+      "summary": "Planet 公告兩顆 Pelican、一顆 Tanager 與 12 顆 SuperDove 已送往發射場，下一班確切日期未公布。",
+      "detail": "Planet 於美東 12/18 公布，Pelican‑13、Pelican‑14、Tanager‑3 和 Flock 4K 的 12 顆 SuperDove 已送往范登堡，準備搭乘 SpaceX Transporter‑19 共乘任務。公司展望 2027 年初發射，但未公布確切日期或時間窗。這是出貨里程碑，不是入軌；Pelican 可核實已入軌數維持 11 顆。",
+      "sources": [
+        {
+          "label": "Planet 公司新聞稿（Business Wire 原文）",
+          "url": "https://www.businesswire.com/news/home/20261218376601/en/Planet-Ships-Pelican-13-Pelican-14-Tanager-3-and-Flock-4K-to-Launch-Site",
+          "type": "官方"
+        }
+      ]
+    },
+    {
+      "id": "rklb-ussf-contract-first-mission-confirmed-20261219",
+      "date": "2026-12-19",
+      "company": "Rocket Lab",
+      "program": "Rocket Lab／多次發射合約",
+      "category": "合約／首項任務完成",
+      "status": "公司確認首項合約任務完成",
+      "tone": "positive",
+      "title": "Rocket Lab 確認完成多次發射合約首項任務",
+      "summary": "Rocket Lab 公告已完成一項多次發射合約的首項任務；屬公司對既有飛行的確認。",
+      "detail": "Rocket Lab 於美國 12/18 公告，12/16 執行的首次任務已達成合約目標。這筆紀錄是合約由授標進入實際執行的里程碑，不列作另一次新發射，也不計入任何衛星部署。",
+      "sources": [
+        {
+          "label": "Rocket Lab 首項合約任務官方公告",
+          "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-launches-first-mission-under-record-266m-contract-us",
+          "type": "官方"
+        }
+      ]
+    },
     {
       "id": "rklb-iridium-acquisition-completed-20261217",
       "date": "2026-12-17",

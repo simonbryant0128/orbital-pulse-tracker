@@ -1,5 +1,5 @@
 {
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-19",
   "items": [
     {
       "id": "spacex",
@@ -87,9 +87,9 @@
       "name": "Planet Labs",
       "ticker": "PL",
       "focus": "Pelican · PlanetScope · Tanager · 地球觀測",
-      "status": "與 Stoke Space 簽署 Nova 多次發射協議並取得主酬載權；首班未定",
+      "status": "Transporter‑19 共乘任務的 15 顆衛星已送往發射場；確切日期未公布",
       "statusTone": "positive",
-      "source": "https://investors.planet.com/news/news-details/2026/Planet-and-Stoke-Space-Sign-Multi-Launch-Agreement-for-Nova-Launch-Capabilities/default.aspx"
+      "source": "https://www.businesswire.com/news/home/20261218376601/en/Planet-Ships-Pelican-13-Pelican-14-Tanager-3-and-Flock-4K-to-Launch-Site"
     },
     {
       "id": "blacksky",
