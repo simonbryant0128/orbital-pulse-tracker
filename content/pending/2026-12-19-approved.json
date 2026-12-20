@@ -1,0 +1,32 @@
+{
+  "state": "approved-source-snapshot",
+  "checkedDate": "2026-12-19",
+  "events": [
+    {
+      "id": "sx-15-21-faa-window-revision-20261219",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-19"
+    },
+    {
+      "id": "pl-transporter19-shipment-20261219",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-19"
+    },
+    {
+      "id": "rklb-ussf-contract-first-mission-confirmed-20261219",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-19"
+    }
+  ],
+  "deployments": [
+    {
+      "id": "planet-pelican",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-19"
+    }
+  ]
+}
