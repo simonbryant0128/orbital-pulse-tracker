@@ -5,10 +5,10 @@
       "name": "Starship",
       "company": "SpaceX",
       "vehicle": "Starship V3",
-      "status": "德州 Flight 16 空域已排定；佛州首飛未定",
-      "statusTone": "watch",
-      "headline": "FAA 列出 Starbase Flight 16 空域窗口",
-      "detail": "FAA 作業公告列出台北 12/21 05:00–06:55 為德州 Flight 16 的主空域窗口。這不是佛州首飛，也不代表已發射或有衛星入軌。Super Heavy 抵達甘迺迪太空中心的進展保留，佛州首飛日期仍未公告。",
+      "status": "德州 Flight 16 已完成雙級回收；佛州首飛未定",
+      "statusTone": "positive",
+      "headline": "Starship Flight 16 首次在同一任務回收兩級",
+      "detail": "SpaceX 確認德州 Starbase 發射塔先後接住 Super Heavy 與 Starship 上級。該任務已部署 24 顆 Starlink V3。這不是佛州首飛；該次任務日期仍未公告。",
       "stages": [
         {
           "label": "V3 地面驗證",
@@ -23,12 +23,12 @@
           "state": "complete"
         },
         {
-          "label": "德州 Flight 16（FAA 空域窗口）",
-          "state": "upcoming"
+          "label": "德州 Flight 16 雙級回收",
+          "state": "complete"
         }
       ],
-      "next": "台北 12/21 05:00–06:55｜FAA 空域，非確認起飛",
-      "source": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12162026&advn=115&facId=DCC"
+      "next": "佛州首飛｜待 SpaceX 公告",
+      "source": "https://x.com/SpaceX/status/2135462210201907359"
     },
     {
       "id": "neutron",

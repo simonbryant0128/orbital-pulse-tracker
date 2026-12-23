@@ -1,5 +1,5 @@
 {
-  "lastVerified": "2026-12-19",
+  "lastVerified": "2026-12-23",
   "items": [
     {
       "id": "amazon-leo-lf04-window-20261215",
@@ -12,24 +12,14 @@
       "source": "https://www.aboutamazon.com/news/innovation-at-amazon/project-kuiper-satellite-rocket-launch-progress-updates"
     },
     {
-      "id": "sx-15-21-faa-window-revision-20261219",
+      "id": "sx-starlink-15-21-faa-20261223",
       "company": "SpaceX",
-      "mission": "SpaceX 15‑21（FAA 標識）",
-      "window": "12/21 00:35–05:18（台北；FAA 空域）",
+      "mission": "Starlink 15‑21",
+      "window": "12/24 04:02–08:45（台北；FAA 空域）",
       "bucket": "30d",
-      "confidence": "FAA 空域作業窗口；非業者確認的發射時刻",
+      "confidence": "監管空域窗口；不是業者發射承諾",
       "vehicle": "FAA 公告未列載具",
-      "source": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12182026&advn=96&facId=DCC"
-    },
-    {
-      "id": "sx-starship-flight16-faa-window-20261217",
-      "company": "SpaceX",
-      "mission": "Starship Flight 16／Starbase",
-      "window": "12/21 05:00–06:55（台北；FAA 空域）",
-      "bucket": "30d",
-      "confidence": "FAA 空域作業窗口；非起飛或執照核准確認",
-      "vehicle": "Starship",
-      "source": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12162026&advn=115&facId=DCC"
+      "source": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12232026&advn=43&facId=DCC"
     },
     {
       "id": "fly-blue-ghost-south-pole-cdr-20261201",
