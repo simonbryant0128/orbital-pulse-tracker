@@ -1,23 +1,23 @@
 {
-  "lastVerified": "2026-12-19",
+  "lastVerified": "2026-12-23",
   "items": [
     {
       "id": "spacex",
       "name": "SpaceX",
       "ticker": "SPCX",
       "focus": "發射服務 · Starlink · Starship",
-      "status": "FAA 列出德州 Starship Flight 16 空域窗口；佛州首飛仍未定",
-      "statusTone": "watch",
-      "source": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12162026&advn=115&facId=DCC"
+      "status": "Starship Flight 16 同一任務首次回收兩級；24 顆 Starlink V3 已入軌",
+      "statusTone": "positive",
+      "source": "https://x.com/SpaceX/status/2135462210201907359"
     },
     {
       "id": "rocket-lab",
       "name": "Rocket Lab",
       "ticker": "RKLB",
       "focus": "Electron · HASTE · Neutron · 太空系統",
-      "status": "已完成收購 Iridium；66 顆為既有通訊星座，非新增部署",
+      "status": "Electron 成功部署 LOXSAT 太空船；接下來進入調試",
       "statusTone": "positive",
-      "source": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-completes-iridium-acquisition-creating-end-end-space"
+      "source": "https://www.globenewswire.com/news-release/2026/12/23/3426569/0/en/mission-success-rocket-lab-delivers-loxsat-launch-and-spacecraft-mission-for-eta-space-nasa.html"
     },
     {
       "id": "blue-origin",

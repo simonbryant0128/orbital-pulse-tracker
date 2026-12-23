@@ -1,0 +1,32 @@
+{
+  "state": "approved-source-snapshot",
+  "checkedDate": "2026-12-23",
+  "events": [
+    {
+      "id": "rklb-loxsat-deployment-20261223",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "sx-starship-flight16-double-recovery-20261223",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-23"
+    },
+    {
+      "id": "sx-starlink-15-21-faa-20261223",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-23"
+    }
+  ],
+  "deployments": [
+    {
+      "id": "starlink",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-23"
+    }
+  ]
+}

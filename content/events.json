@@ -1,6 +1,78 @@
 {
-  "lastVerified": "2026-12-19",
+  "lastVerified": "2026-12-23",
   "events": [
+    {
+      "id": "rklb-loxsat-deployment-20261223",
+      "date": "2026-12-23",
+      "company": "Rocket Lab",
+      "program": "Electron／LOXSAT",
+      "category": "發射／太空船部署",
+      "status": "Electron 成功發射；Photon 已部署",
+      "tone": "positive",
+      "title": "Rocket Lab 成功部署 NASA 支援的 LOXSAT 任務",
+      "summary": "Electron 於台北 12/23 13:16 從紐西蘭升空，Rocket Lab 確認 Photon 太空船已部署。",
+      "detail": "Rocket Lab 公告，LOX’d And Loaded 於紐西蘭 12/23 18:16（台北 13:16）從 Launch Complex 1 起飛，將搭載 Eta Space LOXSAT 酬載的 Photon 太空船送入低地球軌道。此為一艘太空船，不將酬載另計一顆衛星。接下來先進行太空船調試，再開始為期約九個月的低溫推進劑管理示範；成功部署不代表實驗已完成。",
+      "sources": [
+        {
+          "label": "Rocket Lab：LOXSAT 任務成功（公司新聞稿原文）",
+          "url": "https://www.globenewswire.com/news-release/2026/12/23/3426569/0/en/mission-success-rocket-lab-delivers-loxsat-launch-and-spacecraft-mission-for-eta-space-nasa.html",
+          "type": "官方"
+        },
+        {
+          "label": "NASA：LOXSAT 任務背景",
+          "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+          "type": "官方"
+        }
+      ]
+    },
+    {
+      "id": "sx-starship-flight16-double-recovery-20261223",
+      "date": "2026-12-23",
+      "company": "SpaceX",
+      "program": "Starship／Flight 16",
+      "category": "火箭／雙級回收里程碑",
+      "status": "SpaceX 確認同一飛行兩級均回收",
+      "tone": "positive",
+      "title": "Starship Flight 16 首次在同一任務回收兩級",
+      "summary": "SpaceX 確認發射塔接回 Super Heavy 與 Starship 上級；同一任務較早已部署 24 顆 Starlink V3。",
+      "detail": "Flight 16 由德州 Starbase 發射。SpaceX 在台北 12/23 03:47 左右發文確認，上級返回後由發射塔接住，使這次飛行成為公司首次在同一任務回收 Super Heavy 助推器及 Starship 上級；FAA 亦確認再入成功。公司較早已確認本班 24 顆 Starlink V3 全數入軌。這是單次部署數，不是已商轉數，也不加到不同口徑的在軌工作數。",
+      "sources": [
+        {
+          "label": "SpaceX 正式確認兩級回收",
+          "url": "https://x.com/SpaceX/status/2135462210201907359",
+          "type": "官方"
+        },
+        {
+          "label": "SpaceX 確認 24 顆 Starlink V3 已入軌",
+          "url": "https://x.com/SpaceX/status/2135140756843069584",
+          "type": "官方"
+        },
+        {
+          "label": "FAA 12/22 第 076 號公告：再入成功",
+          "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12222026&advn=76&facId=DCC",
+          "type": "監管"
+        }
+      ]
+    },
+    {
+      "id": "sx-starlink-15-21-faa-20261223",
+      "date": "2026-12-23",
+      "company": "SpaceX",
+      "program": "Starlink／15‑21",
+      "category": "排程／空域公告",
+      "status": "FAA 公布主空域窗口；起飛未確認",
+      "tone": "watch",
+      "title": "FAA 確認 Starlink 15‑21 空域窗口移至台北 12/24",
+      "summary": "FAA 第 043 號公告列台北 12/24 04:02–08:45 為主空域窗口；未確認起飛或部署。",
+      "detail": "FAA 於 12/23 10:25 UTC（台北 18:25）發布第 043 號作業公告。范登堡 Starlink 15‑21 主窗口為 12/23 20:02 至 12/24 00:45 UTC（台北 12/24 04:02–08:45），取代主表上已過期的空域窗口。FAA 時間是空域作業安排，不能當作 SpaceX 確認的起飛時刻或部署結果；不調整在軌工作數。",
+      "sources": [
+        {
+          "label": "FAA 12/23 第 043 號作業公告",
+          "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12232026&advn=43&facId=DCC",
+          "type": "監管"
+        }
+      ]
+    },
     {
       "id": "sx-15-21-faa-window-revision-20261219",
       "date": "2026-12-19",
