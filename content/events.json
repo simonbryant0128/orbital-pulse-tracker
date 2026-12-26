@@ -1,6 +1,54 @@
 {
-  "lastVerified": "2026-12-23",
+  "lastVerified": "2026-12-24",
   "events": [
+    {
+      "id": "sx-starlink-15-21-faa-scrub-20261224",
+      "date": "2026-12-24",
+      "company": "SpaceX",
+      "program": "Starlink／15‑21",
+      "category": "排程／發射取消",
+      "status": "FAA 確認本次嘗試取消；新窗口待定",
+      "tone": "watch",
+      "title": "FAA 確認 Starlink 15‑21 本次發射嘗試取消",
+      "summary": "FAA 於台北 12/24 09:09 確認范登堡這次發射嘗試取消；公告將主、備援空域窗口均改列待定。",
+      "detail": "原第 043 號公告的主空域窗口為台北 12/24 04:02–08:45。FAA 第 017 號公告於 12/24 01:09 UTC（台北 09:09）確認這次嘗試取消，並把 Starlink 15‑21 的主、備援空域窗口都改列待定。這是單次發射嘗試取消，並非整項任務取消；本次不計衛星部署，不沿用已失效的備援窗口，也不自行填入業者發射日期。",
+      "sources": [
+        {
+          "label": "FAA 12/24 第 017 號作業公告",
+          "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12242026&advn=17&facId=ATCSCC&title=ATCSCC+ADVZY+017+DCC+12%2F24%2F2026+OPERATIONS+PLAN&titleDate=12%2F24%2F2026",
+          "type": "監管"
+        },
+        {
+          "label": "FAA 12/23 第 043 號作業公告（原窗口）",
+          "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12232026&advn=43&facId=DCC",
+          "type": "監管"
+        }
+      ]
+    },
+    {
+      "id": "sx-starlink-starshield-service-statement-20261224",
+      "date": "2026-12-24",
+      "company": "SpaceX",
+      "program": "Starlink／Starshield",
+      "category": "衛星通訊／服務聲明",
+      "status": "公司發布說明；非發射或部署結果",
+      "tone": "neutral",
+      "title": "SpaceX 說明商用 Starlink 與政府衛星網路的區別",
+      "summary": "SpaceX 發布關於烏克蘭衛星通訊的聲明，說明商用 Starlink 與獨立的政府衛星網路分屬不同服務。",
+      "detail": "SpaceX 於美東 12/23（台北 12/24）發表公司聲明，說明商用 Starlink 支援民生與緊急通訊，並將其與美國政府擁有及管理的獨立衛星通訊網路區分。這筆紀錄只記載公司對服務定位與所有權的公開說明，不將它視為政府公告、合約變更、新一批衛星部署或業者發射日。",
+      "sources": [
+        {
+          "label": "SpaceX 官方說明：Starshield and Starlink in Ukraine",
+          "url": "https://www.spacex.com/updates/starship-2025",
+          "type": "官方"
+        },
+        {
+          "label": "SpaceX 官方發布貼文",
+          "url": "https://x.com/SpaceX/status/2135767403476734381",
+          "type": "官方"
+        }
+      ]
+    },
     {
       "id": "rklb-loxsat-deployment-20261223",
       "date": "2026-12-23",

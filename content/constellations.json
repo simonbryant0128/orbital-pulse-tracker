@@ -1,5 +1,5 @@
 {
-  "lastVerified": "2026-12-23",
+  "lastVerified": "2026-12-24",
   "methodology": "Amazon Leo、AST SpaceMobile、Planet、BlackSky、Spire、Globalstar、MDA CHORUS、OneWeb 更新計畫與 Equatys 採公司官方任務、投資人關係或監管申報資料；Starlink 採 Jonathan McDowell 的第三方 Total Working 軌道統計。下一次任務只採官方窗口，未公布確切日期時不以第三方預測補值。不同計畫的總量、來源日與統計口徑不同，不應直接互相比較。",
   "items": [
     {
@@ -15,17 +15,17 @@
       "accent": "cyan",
       "source": "https://planet4589.org/space/con/star/stats.html",
       "sourceClass": "第三方軌道統計",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-24",
       "deployment": {
         "totalLabel": "目前在軌工作中",
-        "nextMission": "Starlink 15‑21",
+        "nextMission": "Starlink 15‑21（下次嘗試）",
         "nextLaunchDate": null,
-        "nextLaunchDisplay": "12/24 04:02–08:45（台北；FAA 空域）",
-        "nextStatus": "FAA 已列主空域作業窗口；業者起飛未確認。Flight 16 的 24 顆為單批部署，不調整既有在軌工作數。",
+        "nextLaunchDisplay": "待定（FAA 未列新窗口）",
+        "nextStatus": "FAA 確認本次發射嘗試取消；主、備援空域窗口均待定。本次未部署，不調整在軌工作數。",
         "nextVehicle": "FAA 公告未列載具",
-        "nextSourceLabel": "FAA 12/23 第 043 號作業公告",
-        "nextSource": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12232026&advn=43&facId=DCC",
-        "scheduleConfidence": "監管空域窗口；不是業者發射承諾"
+        "nextSourceLabel": "FAA 12/24 第 017 號作業公告",
+        "nextSource": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12242026&advn=17&facId=ATCSCC&title=ATCSCC+ADVZY+017+DCC+12%2F24%2F2026+OPERATIONS+PLAN&titleDate=12%2F24%2F2026",
+        "scheduleConfidence": "監管確認本次取消；新窗口待定"
       },
       "breakdownLabel": "2026-08-12 Total Working 版本快照",
       "breakdown": [

@@ -1,0 +1,26 @@
+{
+  "state": "approved-source-snapshot",
+  "checkedDate": "2026-12-24",
+  "events": [
+    {
+      "id": "sx-starlink-15-21-faa-scrub-20261224",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-24"
+    },
+    {
+      "id": "sx-starlink-starshield-service-statement-20261224",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-24"
+    }
+  ],
+  "deployments": [
+    {
+      "id": "starlink",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-24"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "lastVerified": "2026-12-23",
+  "lastVerified": "2026-12-24",
   "items": [
     {
       "id": "amazon-leo-lf04-window-20261215",
@@ -12,14 +12,14 @@
       "source": "https://www.aboutamazon.com/news/innovation-at-amazon/project-kuiper-satellite-rocket-launch-progress-updates"
     },
     {
-      "id": "sx-starlink-15-21-faa-20261223",
+      "id": "sx-starlink-15-21-faa-scrub-20261224",
       "company": "SpaceX",
-      "mission": "Starlink 15‑21",
-      "window": "12/24 04:02–08:45（台北；FAA 空域）",
-      "bucket": "30d",
-      "confidence": "監管空域窗口；不是業者發射承諾",
+      "mission": "Starlink 15‑21（下次嘗試）",
+      "window": "待定（FAA 未列新窗口）",
+      "bucket": "tbd",
+      "confidence": "監管確認本次取消；新窗口待定",
       "vehicle": "FAA 公告未列載具",
-      "source": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12232026&advn=43&facId=DCC"
+      "source": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12242026&advn=17&facId=ATCSCC&title=ATCSCC+ADVZY+017+DCC+12%2F24%2F2026+OPERATIONS+PLAN&titleDate=12%2F24%2F2026"
     },
     {
       "id": "fly-blue-ghost-south-pole-cdr-20261201",
