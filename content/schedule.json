@@ -1,25 +1,15 @@
 {
-  "lastVerified": "2026-12-24",
+  "lastVerified": "2026-12-26",
   "items": [
     {
-      "id": "amazon-leo-lf04-window-20261215",
-      "company": "Amazon Leo",
-      "mission": "LF-04（Leo Falcon 4）",
-      "window": "12/19 16:53–19:18（台北，官方目標）",
-      "bucket": "30d",
-      "confidence": "業者官方目標窗口；可變動，待實際發射確認",
-      "vehicle": "SpaceX Falcon 9",
-      "source": "https://www.aboutamazon.com/news/innovation-at-amazon/project-kuiper-satellite-rocket-launch-progress-updates"
-    },
-    {
-      "id": "sx-starlink-15-21-faa-scrub-20261224",
+      "id": "sx-starlink-15-21-faa-window-20261226",
       "company": "SpaceX",
-      "mission": "Starlink 15‑21（下次嘗試）",
-      "window": "待定（FAA 未列新窗口）",
-      "bucket": "tbd",
-      "confidence": "監管確認本次取消；新窗口待定",
+      "mission": "Starlink 15‑21",
+      "window": "12/27 03:18–08:01（台北；FAA 空域）",
+      "bucket": "30d",
+      "confidence": "FAA 空域窗口；非業者起飛確認",
       "vehicle": "FAA 公告未列載具",
-      "source": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12242026&advn=17&facId=ATCSCC&title=ATCSCC+ADVZY+017+DCC+12%2F24%2F2026+OPERATIONS+PLAN&titleDate=12%2F24%2F2026"
+      "source": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12262026&advn=73"
     },
     {
       "id": "fly-blue-ghost-south-pole-cdr-20261201",

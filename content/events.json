@@ -1,6 +1,30 @@
 {
-  "lastVerified": "2026-12-24",
+  "lastVerified": "2026-12-26",
   "events": [
+    {
+      "id": "sx-starlink-15-21-faa-window-20261226",
+      "date": "2026-12-26",
+      "company": "SpaceX",
+      "program": "Starlink／15‑21",
+      "category": "排程／空域公告",
+      "status": "FAA 重新列出主、備援空域窗口",
+      "tone": "watch",
+      "title": "FAA 重新排定 Starlink 15‑21 空域窗口",
+      "summary": "FAA 第 073 號公告列台北 12/27 03:18–08:01 為主空域窗口；這不是 SpaceX 確認的起飛時間。",
+      "detail": "FAA 於 12/26 12:53 UTC（台北 20:53）發布第 073 號作業公告。范登堡 Starlink 15‑21 主空域窗口為 12/26 19:18 至 12/27 00:01 UTC（台北 12/27 03:18–08:01），備援為 12/27 19:04–23:47 UTC（台北 12/28 03:04–07:47）。此公告後續接在 12/24 的取消紀錄之後；截至台北 12/26 22:12，這是監管空域作業安排，並非確認已起飛或已部署，不調整在軌工作數。",
+      "sources": [
+        {
+          "label": "FAA 12/26 第 073 號作業公告",
+          "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12262026&advn=73",
+          "type": "監管"
+        },
+        {
+          "label": "FAA 12/24 第 017 號公告：當次嘗試取消",
+          "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12242026&advn=17&facId=DCC",
+          "type": "監管"
+        }
+      ]
+    },
     {
       "id": "sx-starlink-15-21-faa-scrub-20261224",
       "date": "2026-12-24",
