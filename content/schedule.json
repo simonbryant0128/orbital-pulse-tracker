@@ -1,15 +1,15 @@
 {
-  "lastVerified": "2026-12-26",
+  "lastVerified": "2026-12-28",
   "items": [
     {
-      "id": "sx-starlink-15-21-faa-window-20261226",
+      "id": "sx-starlink-15-19-official-window-20270103",
       "company": "SpaceX",
-      "mission": "Starlink 15‑21",
-      "window": "12/27 03:18–08:01（台北；FAA 空域）",
+      "mission": "Starlink 15‑19",
+      "window": "2027/01/03 01:38–05:38（台北）",
       "bucket": "30d",
-      "confidence": "FAA 空域窗口；非業者起飛確認",
-      "vehicle": "FAA 公告未列載具",
-      "source": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12262026&advn=73"
+      "confidence": "官方目標窗口／可能變動",
+      "vehicle": "Falcon 9",
+      "source": "https://www.spacex.com/launches/sl-15-19"
     },
     {
       "id": "fly-blue-ghost-south-pole-cdr-20261201",

@@ -1,6 +1,54 @@
 {
-  "lastVerified": "2026-12-26",
+  "lastVerified": "2026-12-28",
   "events": [
+    {
+      "id": "rklb-electron-105-deployment-20261227",
+      "date": "2026-12-27",
+      "company": "Rocket Lab",
+      "program": "Electron／The Fast And The Curious",
+      "category": "發射／衛星部署",
+      "status": "Electron 第 105 次任務成功；1 顆衛星已部署",
+      "tone": "positive",
+      "title": "Rocket Lab 第 105 次任務部署一顆地球觀測衛星",
+      "summary": "Electron 於台北 12/27 21:56 從紐西蘭發射，為未具名客戶部署一顆地球觀測衛星。",
+      "detail": "The Fast And The Curious 於紐西蘭 12/28 02:56（12/27 13:56 UTC、台北 12/27 21:56）從 Māhia 一號發射場升空，將一顆地球觀測衛星送到約 470 公里低地球軌道。Rocket Lab 稱這是第 105 次任務，也是公司 2026 年第 26 次發射；全年 26 次包含 Electron 與 HASTE。業者只稱客戶保密，未確認它是 BlackSky 第七顆 Gen‑3。",
+      "sources": [
+        {
+          "label": "Rocket Lab：The Fast And The Curious 任務頁",
+          "url": "https://rocketlabcorp.com/missions/launches/the-fast-and-the-curious/",
+          "type": "官方"
+        },
+        {
+          "label": "Rocket Lab：第 105 次任務成功公告",
+          "url": "https://rocketlabcorp.com/updates/mission-success-rocket-lab-closes-out-record-breaking-2026-with-105th-electron-launch-and-nbsp/",
+          "type": "官方"
+        }
+      ]
+    },
+    {
+      "id": "sx-starlink-15-21-deployment-20261227",
+      "date": "2026-12-27",
+      "company": "SpaceX",
+      "program": "Starlink／15‑21",
+      "category": "發射／衛星部署",
+      "status": "Falcon 9 完成發射；27 顆進入低地球軌道",
+      "tone": "positive",
+      "title": "SpaceX 將 27 顆 Starlink 15‑21 衛星送入低軌",
+      "summary": "Falcon 9 於台北 12/27 06:28 從范登堡發射，將 27 顆 Starlink 衛星送入低地球軌道。",
+      "detail": "SpaceX 公告，Falcon 9 於美西 12/26 14:28（UTC 22:28、台北 12/27 06:28）從范登堡 SLC‑4E 升空，將 27 顆 Starlink 衛星送入低地球軌道。一級助推器完成第 10 次飛行並在太平洋無人船上著陸。先前的 FAA 主空域窗口是排程紀錄，本次以業者公告記錄實際結果；27 顆是本批次部署數，不直接換算為工作中衛星總量。",
+      "sources": [
+        {
+          "label": "SpaceX：Starlink 15‑21 官方任務結果",
+          "url": "https://www.spacex.com/launches/sl-15-21",
+          "type": "官方"
+        },
+        {
+          "label": "FAA 12/26 第 073 號空域公告",
+          "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12262026&advn=73",
+          "type": "監管"
+        }
+      ]
+    },
     {
       "id": "sx-starlink-15-21-faa-window-20261226",
       "date": "2026-12-26",
