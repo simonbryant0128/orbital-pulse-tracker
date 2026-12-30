@@ -26,6 +26,30 @@
       ]
     },
     {
+      "id": "fly-solux-pegasus-selection-20261229",
+      "date": "2026-12-29",
+      "company": "Firefly Aerospace",
+      "program": "Solux／Pegasus 月球車",
+      "category": "合作／技術里程碑",
+      "status": "Lunar Outpost 選用 Solux；未公布發射日",
+      "tone": "positive",
+      "title": "Lunar Outpost 選用 Firefly Solux 支援 Pegasus 月球車",
+      "summary": "Firefly 宣布，Solux 相機與機器視覺硬體獲選，將支援 NASA Artemis 的 Pegasus 月球車自主導航。",
+      "detail": "Firefly 於美東 12/29 08:00（台北 21:00）宣布 Lunar Outpost 選用 Solux 支援 Pegasus 月球車的月面自主導航。Firefly 表示，Pegasus 已完成 NASA 初步設計審查，目標在月球南極支援探勘、科學研究及後續任務準備。Solux 曾用於 Blue Ghost Mission 1；這次公告是系統選用，不代表 Pegasus 已發射或部署，也未公布發射日期。",
+      "sources": [
+        {
+          "label": "Firefly Aerospace：Pegasus 選用 Solux 官方公告",
+          "url": "https://fireflyspace.com/news/fireflys-solux-vision-system-selected-by-lunar-outpost-for-the-pegasus-lunar-terrain-vehicle/",
+          "type": "官方"
+        },
+        {
+          "label": "Firefly 公司新聞稿原文（含發布時間）",
+          "url": "https://www.globenewswire.com/news-release/2026/12/29/3428001/0/en/firefly-s-solux-vision-system-selected-by-lunar-outpost-for-the-pegasus-lunar-terrain-vehicle.html",
+          "type": "官方"
+        }
+      ]
+    },
+    {
       "id": "rklb-electron-105-deployment-20261227",
       "date": "2026-12-27",
       "company": "Rocket Lab",
