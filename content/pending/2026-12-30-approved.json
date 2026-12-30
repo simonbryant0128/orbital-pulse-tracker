@@ -1,0 +1,19 @@
+{
+  "state": "approved-source-snapshot",
+  "checkedDate": "2026-12-30",
+  "events": [
+    {
+      "id": "fly-solux-pegasus-selection-20261229",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-30"
+    },
+    {
+      "id": "sx-ussf494-reschedule-20261230",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-30"
+    }
+  ],
+  "deployments": []
+}

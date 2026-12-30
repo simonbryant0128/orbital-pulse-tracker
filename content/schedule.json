@@ -1,6 +1,16 @@
 {
-  "lastVerified": "2026-12-28",
+  "lastVerified": "2026-12-30",
   "items": [
+    {
+      "id": "sx-ussf494-reschedule-20261230",
+      "company": "SpaceX",
+      "mission": "USSF‑494",
+      "window": "2027/01/04 08:11–12:11（台北）",
+      "bucket": "30d",
+      "confidence": "SpaceX 官方目標窗口／可能變動",
+      "vehicle": "Falcon 9",
+      "source": "https://www.spacex.com/launches/ussf494"
+    },
     {
       "id": "sx-starlink-15-19-official-window-20270103",
       "company": "SpaceX",
