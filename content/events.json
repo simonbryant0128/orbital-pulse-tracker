@@ -1,6 +1,30 @@
 {
-  "lastVerified": "2026-12-28",
+  "lastVerified": "2026-12-30",
   "events": [
+    {
+      "id": "sx-ussf494-reschedule-20261230",
+      "date": "2026-12-30",
+      "company": "SpaceX",
+      "program": "Falcon 9／USSF‑494",
+      "category": "排程／延期",
+      "status": "SpaceX 改列 1/4 台北時間的目標窗口；未起飛",
+      "tone": "watch",
+      "title": "SpaceX 將 USSF‑494 目標窗口移至台北 1/4",
+      "summary": "SpaceX 已將原列台北 12/30 的 USSF‑494 任務移至台北 1/4 08:11–12:11；這不是發射或部署結果。",
+      "detail": "SpaceX 的先前公開任務清單列 12/30 01:20–05:20 UTC（台北 09:20–13:20）。官方任務頁已改列美西 1/3 下午 16:11 起的四小時窗口，也就是台北 1/4 08:11–12:11，並列美西 1/4 15:57（台北 1/5 07:57）為備援機會。此為業者目標排程，仍可能變更；本次不推定改期原因，也不記為起飛或部署。",
+      "sources": [
+        {
+          "label": "SpaceX：USSF‑494 官方任務頁",
+          "url": "https://www.spacex.com/launches/ussf494",
+          "type": "官方"
+        },
+        {
+          "label": "SpaceX 任務清單：先前公開窗口",
+          "url": "https://www.spacex.com/launches?mibextid=E8Ytc9",
+          "type": "官方"
+        }
+      ]
+    },
     {
       "id": "rklb-electron-105-deployment-20261227",
       "date": "2026-12-27",
