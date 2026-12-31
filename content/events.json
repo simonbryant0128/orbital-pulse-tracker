@@ -1,6 +1,59 @@
 {
-  "lastVerified": "2026-12-30",
+  "lastVerified": "2026-12-31",
   "events": [
+    {
+      "id": "sx-starlink-15-19-faa-backup-20261231",
+      "date": "2026-12-31",
+      "company": "SpaceX",
+      "program": "Starlink／15‑19",
+      "category": "排程／空域公告",
+      "status": "FAA 列主、備援空域窗口；業者起飛時間未確認",
+      "tone": "watch",
+      "title": "FAA 列出 Starlink 15‑19 備援空域窗口",
+      "summary": "FAA 維持台北 1/3 01:38–06:21 為主空域窗口，並列台北 1/4 01:28–06:11 為備援；兩者均非確認的起飛時間。",
+      "detail": "FAA 12/30 第 070 號公告已列出備援，第 026 號公告於 12/31 01:17 UTC（台北 09:17）維持同一安排。范登堡主空域窗口為 1/2 17:38–22:21 UTC（台北 1/3 01:38–06:21），備援為 1/3 17:28–22:11 UTC（台北 1/4 01:28–06:11）。此前的第 029 號公告只列主窗口。本次查核未在 SpaceX 目前任務清單看見 15‑19 的業者目標窗口，不將 FAA 時間寫成起飛時間、取消通知或部署證據。",
+      "sources": [
+        {
+          "label": "FAA 12/31 第 026 號作業公告",
+          "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12312026&advn=26",
+          "type": "監管"
+        },
+        {
+          "label": "FAA 12/30 第 070 號作業公告",
+          "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12302026&advn=70",
+          "type": "監管"
+        },
+        {
+          "label": "FAA 12/30 第 029 號作業公告（首次查核前）",
+          "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12302026&advn=29",
+          "type": "監管"
+        }
+      ]
+    },
+    {
+      "id": "sx-kf5-faa-airspace-20261230",
+      "date": "2026-12-30",
+      "company": "SpaceX",
+      "program": "SpaceX／KF5（FAA 代號）",
+      "category": "排程／空域公告",
+      "status": "FAA 列出主、備援空域窗口；未確認載荷",
+      "tone": "watch",
+      "title": "FAA 公布 SpaceX KF5 主、備援空域窗口",
+      "summary": "FAA 列卡納維爾角 KF5 主空域窗口為台北 1/8 07:49–11:06；未公布載荷或業者起飛時間。",
+      "detail": "FAA 於 12/30 14:41 UTC（台北 22:41）發布第 070 號作業公告，列出卡納維爾角 SPACEX KF5 的主窗口為 1/7 23:49 至 1/8 03:06 UTC（台北 1/8 07:49–11:06），備援為 1/8 23:27 至 1/9 02:44 UTC（台北 1/9 07:27–10:44）。12/31 第 026 號公告維持安排。KF5 為 FAA 所用代號；官方資料未把這個代號與特定星座或載荷相連，也未確認起飛或部署。",
+      "sources": [
+        {
+          "label": "FAA 12/30 第 070 號作業公告",
+          "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12302026&advn=70",
+          "type": "監管"
+        },
+        {
+          "label": "FAA 12/31 第 026 號作業公告",
+          "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12312026&advn=26",
+          "type": "監管"
+        }
+      ]
+    },
     {
       "id": "sx-ussf494-reschedule-20261230",
       "date": "2026-12-30",
