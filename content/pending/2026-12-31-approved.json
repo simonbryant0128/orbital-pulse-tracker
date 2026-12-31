@@ -1,0 +1,26 @@
+{
+  "state": "approved-source-snapshot",
+  "checkedDate": "2026-12-31",
+  "events": [
+    {
+      "id": "sx-starlink-15-19-faa-backup-20261231",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-31"
+    },
+    {
+      "id": "sx-kf5-faa-airspace-20261230",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-31"
+    }
+  ],
+  "deployments": [
+    {
+      "id": "starlink",
+      "reviewStatus": "自動查證",
+      "publicationStatus": "待同步",
+      "checkedDate": "2026-12-31"
+    }
+  ]
+}
